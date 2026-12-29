@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aurelle services — bespoke design, installation and restoration for lighting.">
+  <title>Services | Aurelle</title>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <div class="loader" aria-hidden="true"><span class="loader-mark">Aurelle</span></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="Aurelle home">
+        <span class="logo-icon"><i class="fa-solid fa-lightbulb"></i></span>
+        <span class="logo-text">Aurelle<small>Lighting &amp; Chandeliers</small></span>
+      </a>
+      <nav class="main-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li class="has-dropdown">
+            <a href="index.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Home <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="index.html">Home One <span class="nav-tag">Classic</span></a></li>
+              <li><a href="home-2.html">Home Two <span class="nav-tag">Studio</span></a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="products.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Products <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i></a>
+            <ul class="dropdown dropdown--split">
+              <li class="dd-all"><a href="products.html">All products</a></li>
+              <li class="dd-col"><span class="dd-head">By room</span>
+                <ul>
+                  <li><a href="products.html?room=living#shop">Living room</a></li>
+                  <li><a href="products.html?room=dining#shop">Dining room</a></li>
+                  <li><a href="products.html?room=bedroom#shop">Bedroom</a></li>
+                  <li><a href="products.html?room=foyer#shop">Foyer</a></li>
+                  <li><a href="products.html?room=stairwell#shop">Stairwell</a></li>
+                </ul>
+              </li>
+              <li class="dd-col"><span class="dd-head">By style</span>
+                <ul>
+                  <li><a href="products.html?style=classic#shop">Classical</a></li>
+                  <li><a href="products.html?style=contemporary#shop">Contemporary</a></li>
+                  <li><a href="products.html?style=organic#shop">Organic</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li><a href="lighting-guide.html">Lighting Guide</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-shop-mobile"><a href="products.html" class="btn btn--gold">Shop Now</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="icon-btn icon-badge" type="button" data-open-drawer="wish" aria-label="Open wishlist"><i class="fa-regular fa-heart"></i><span class="badge" data-badge="wish" data-zero="true">0</span></button>
+        <button class="icon-btn icon-badge" type="button" data-open-drawer="cart" aria-label="Open cart"><i class="fa-solid fa-bag-shopping"></i><span class="badge" data-badge="cart" data-zero="true">0</span></button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn dir-toggle" id="dirToggle" type="button" aria-label="Switch to right-to-left layout" aria-pressed="false">RTL</button>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+        <a href="products.html" class="btn btn--gold nav-shop">Shop Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero--page" data-hero>
+      <div class="hero-media"><div class="media" style="--img: url('../images/drum-shades.webp')"></div></div>
+      <div class="container hero-copy">
+        <span class="eyebrow hero-fade">Services</span>
+        <h1 class="display" data-split>From first sketch to final switch</h1>
+        <p class="lead hero-fade">Our designers, installers and restorers work as one team, so your lighting feels planned from the start.</p>
+      </div>
+      <span class="scroll-cue" aria-hidden="true">Scroll</span>
+    </section>
+
+    <section class="section bg-white">
+      <div class="container">
+        <div class="cat-intro" style="margin-bottom: 60px;">
+          <span class="eyebrow" data-reveal>What we do</span>
+          <h2 class="h2" data-split>Four services, one considered process</h2>
+        </div>
+        <div class="num-list">
+          <article class="num-row" data-aos="fade-up">
+            <span class="n">01</span>
+            <h3>Lighting design</h3>
+            <p>A layered plan for every room, covering ambient, task and accent light, with mock-ups and photometric guidance.</p>
+          </article>
+          <article class="num-row" data-aos="fade-up">
+            <span class="n">02</span>
+            <h3>Bespoke fixtures</h3>
+            <p>Made-to-measure chandeliers and pendants, drawn in our studio and finished in our atelier in your chosen metal and glass.</p>
+          </article>
+          <article class="num-row" data-aos="fade-up">
+            <span class="n">03</span>
+            <h3>Installation</h3>
+            <p>Certified fitters handle structural checks, wiring, rigging and final levelling, with a clean handover at the end of the day.</p>
+          </article>
+          <article class="num-row" data-aos="fade-up">
+            <span class="n">04</span>
+            <h3>Restoration</h3>
+            <p>We re-silver, re-wire and re-cut vintage pieces so heirloom light can return to daily use with its character intact.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section guide bg-ivory">
+      <div class="container guide-grid">
+        <div>
+          <span class="eyebrow" data-reveal>How it works</span>
+          <h2 class="h2" data-split>Four steps to a finished room</h2>
+        </div>
+        <div class="guide-rows">
+          <div class="guide-row" data-reveal><div class="gr-top"><span class="gr-room">01 · Consultation</span></div><p class="muted">We visit or video-call, measure the room and learn how you live in it.</p></div>
+          <div class="guide-row" data-reveal><div class="gr-top"><span class="gr-room">02 · Concept</span></div><p class="muted">You receive a lighting plan and two or three fixture options, each with a render.</p></div>
+          <div class="guide-row" data-reveal><div class="gr-top"><span class="gr-room">03 · Making</span></div><p class="muted">Your pieces are made to order, with progress photos at each stage.</p></div>
+          <div class="guide-row" data-reveal><div class="gr-top"><span class="gr-room">04 · Installation</span></div><p class="muted">Our fitters install, test and adjust every circuit before we leave.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section page-cta bg-white">
+      <div class="container">
+        <span class="eyebrow" data-reveal>Start a project</span>
+        <h2 class="h2" data-split>Tell us about your room.</h2>
+        <p class="lead" data-reveal>Share a few details and a designer will respond within two working days.</p>
+        <a href="contact.html" class="btn btn--dark magnetic" data-reveal>Start a conversation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="foot-brand">
+          <a href="index.html" class="logo" aria-label="Aurelle home">
+            <span class="logo-icon"><i class="fa-solid fa-lightbulb"></i></span>
+            <span class="logo-text">Aurelle<small>Lighting &amp; Chandeliers</small></span>
+          </a>
+          <p>Handcrafted lighting for considered interiors, made in small batches.</p>
+          <div class="socials">
+            <a href="404.html" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="404.html" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="404.html" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Shop</h4>
+          <ul>
+            <li><a href="services.html">Chandeliers</a></li>
+            <li><a href="services.html">Pendants</a></li>
+            <li><a href="services.html">Wall &amp; Sconces</a></li>
+            <li><a href="services.html">Table &amp; Floor</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Studio</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Journal</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Contact Us</h4>
+          <ul class="foot-contact">
+            <li><i class="fa-solid fa-phone"></i><span>+91 44 4000 1234</span></li>
+            <li><i class="fa-solid fa-envelope"></i><span>studio@aurelle.example</span></li>
+            <li><i class="fa-solid fa-location-dot"></i><span>742 Evergreen Terrace, Apt 4B<br>Springfield, IL 62704<br>United States</span></li>
+          </ul>
+        </div>
+        <div class="foot-cta">
+          <span class="foot-eyebrow">Let's create something beautiful</span>
+          <h3 class="foot-title">Your light. Our craftsmanship.</h3>
+          <a href="contact.html" class="foot-btn">Start your project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>&copy; 2026 Aurelle Lighting. All rights reserved.</span>
+        <span class="foot-legal"><a href="#">Privacy</a><a href="#">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shop drawer (cart + wishlist) -->
+  <div class="drawer-overlay" id="drawerOverlay" data-close-drawer></div>
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawerTitle">
+    <div class="drawer-head">
+      <h3 id="drawerTitle">Your cart</h3>
+      <button class="drawer-close" type="button" data-close-drawer aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <ul class="drawer-list" id="drawerList"></ul>
+    <div class="drawer-foot">
+      <span class="drawer-total" id="drawerTotal"></span>
+      <button class="btn btn--dark" type="button" data-close-drawer>Continue shopping</button>
+    </div>
+  </aside>
+
+  <button class="back-to-top" id="backTop" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aurelle — handcrafted chandeliers, pendants and lighting for considered interiors.">
+  <title>Aurelle | Home Two</title>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body class="home-2">
+
+  <!-- Page loader -->
+  <div class="loader" aria-hidden="true"><span class="loader-mark">Aurelle</span></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header (identical on every page) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="Aurelle home">
+        <span class="logo-icon"><i class="fa-solid fa-lightbulb"></i></span>
+        <span class="logo-text">Aurelle<small>Lighting &amp; Chandeliers</small></span>
+      </a>
+      <nav class="main-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li class="has-dropdown">
+            <a href="index.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false" aria-current="page">Home <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="index.html">Home One <span class="nav-tag">Classic</span></a></li>
+              <li><a href="home-2.html" aria-current="page">Home Two <span class="nav-tag">Studio</span></a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="products.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Products <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i></a>
+            <ul class="dropdown dropdown--split">
+              <li class="dd-all"><a href="products.html">All products</a></li>
+              <li class="dd-col"><span class="dd-head">By room</span>
+                <ul>
+                  <li><a href="products.html?room=living#shop">Living room</a></li>
+                  <li><a href="products.html?room=dining#shop">Dining room</a></li>
+                  <li><a href="products.html?room=bedroom#shop">Bedroom</a></li>
+                  <li><a href="products.html?room=foyer#shop">Foyer</a></li>
+                  <li><a href="products.html?room=stairwell#shop">Stairwell</a></li>
+                </ul>
+              </li>
+              <li class="dd-col"><span class="dd-head">By style</span>
+                <ul>
+                  <li><a href="products.html?style=classic#shop">Classical</a></li>
+                  <li><a href="products.html?style=contemporary#shop">Contemporary</a></li>
+                  <li><a href="products.html?style=organic#shop">Organic</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li><a href="lighting-guide.html">Lighting Guide</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-shop-mobile"><a href="products.html" class="btn btn--gold">Shop Now</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="icon-btn icon-badge" type="button" data-open-drawer="wish" aria-label="Open wishlist"><i class="fa-regular fa-heart"></i><span class="badge" data-badge="wish" data-zero="true">0</span></button>
+        <button class="icon-btn icon-badge" type="button" data-open-drawer="cart" aria-label="Open cart"><i class="fa-solid fa-bag-shopping"></i><span class="badge" data-badge="cart" data-zero="true">0</span></button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn dir-toggle" id="dirToggle" type="button" aria-label="Switch to right-to-left layout" aria-pressed="false">RTL</button>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+        <a href="products.html" class="btn btn--gold nav-shop">Shop Now</a>
+      </div>
+    </div>
+  </header>
+
+    <main>
+    <div class="hero-track">
+    <section class="hero hl-hero" data-hero aria-label="Designer lamps">
+      <div class="hl-glow" aria-hidden="true"></div>
+      <div class="hl-rings" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <img class="hl-pendants" src="../assets/images/pendant-cluster.webp" alt="Cluster of five brushed brass pendant lamps" width="400" height="600">
+      <div class="container">
+        <div class="hl-copy">
+          <span class="eyebrow hero-fade">Concept of new collection</span>
+          <h1 class="hl-title hero-fade">Designer lamps</h1>
+          <p class="lead hero-fade">Hand-finished pendants in brushed brass and warm glass, made to make every room feel considered.</p>
+          <div class="hero-actions hero-fade">
+            <a href="products.html" class="btn btn--gold">View more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a href="products.html" class="btn btn--ghost">Shop</a>
+          </div>
+        </div>
+      </div>
+      <ul class="hl-social" aria-label="Follow Aurelle">
+        <li><a href="404.html" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+        <li><a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+        <li><a href="contact.html" aria-label="Call us"><i class="fa-solid fa-phone" aria-hidden="true"></i></a></li>
+      </ul>
+      <span class="scroll-cue" aria-hidden="true">Scroll</span>
+    </section>
+    </div>
+
+
+    <!-- Bento collections -->
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="hm-head">
+          <span class="eyebrow">Collections</span>
+          <h2 class="h2">Five ways to <em>layer</em> light</h2>
+        </div>
+        <div class="hm-bento">
+          <a href="products.html" class="hm-tile hm-tile--big">
+            <div class="media" style="--img: url('../images/cage-pendant.webp')"></div>
+            <div class="hm-cap"><div><span>Pendants</span><h3>Cage &amp; sculpted</h3></div><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          </a>
+          <a href="products.html" class="hm-tile">
+            <div class="media" style="--img: url('../images/crystal-chandelier.webp')"></div>
+            <div class="hm-cap"><div><span>Chandeliers</span><h3>Crystal tiers</h3></div><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          </a>
+          <a href="products.html" class="hm-tile">
+            <div class="media" style="--img: url('../images/round-mirror.webp')"></div>
+            <div class="hm-cap"><div><span>Wall</span><h3>Round mirror</h3></div><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          </a>
+          <a href="products.html" class="hm-tile">
+            <div class="media" style="--img: url('../images/kitchen-island.webp')"></div>
+            <div class="hm-cap"><div><span>Table</span><h3>Island trio</h3></div><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          </a>
+          <a href="products.html" class="hm-tile">
+            <div class="media" style="--img: url('../images/paper-lanterns.webp')"></div>
+            <div class="hm-cap"><div><span>Outdoor</span><h3>Paper lanterns</h3></div><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky story -->
+    <section class="section hm-story" id="story">
+      <div class="container hm-story-grid">
+        <div class="hm-stage-inner">
+          <span class="eyebrow">The process</span>
+          <h2 class="h2">From sketch <em>to glow</em></h2>
+          <div class="hm-stage-media">
+            <div class="media is-on" style="--img: url('../images/drum-shades.webp')"></div>
+            <div class="media" style="--img: url('../images/hanging-plants.webp')"></div>
+            <div class="media" style="--img: url('../images/edison-bulbs.webp')"></div>
+            <div class="media" style="--img: url('../images/living-rings.webp')"></div>
+          </div>
+        </div>
+        <ol class="hm-steps">
+          <li class="hm-step is-on" data-step="0"><b>01</b><h3>Sketch the silhouette</h3><p>We start with the shape of the room, then draw a fixture that answers it rather than fights it.</p></li>
+          <li class="hm-step" data-step="1"><b>02</b><h3>Choose the material</h3><p>Brass, smoked glass, opal or crystal. Each finish changes how the light lands on the wall.</p></li>
+          <li class="hm-step" data-step="2"><b>03</b><h3>Shape it in the atelier</h3><p>Our makers hand-form every piece, then test the light at three brightness levels before it leaves.</p></li>
+          <li class="hm-step" data-step="3"><b>04</b><h3>Hang it and live with it</h3><p>We send a hanging guide and a follow-up call so the fixture sits exactly where it should.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Design & finish explorer (highlights the craft) -->
+    <section class="section hm-finish" id="finish">
+      <div class="container hm-finish-grid">
+        <div class="hm-finish-media" data-finish-stage>
+          <img class="hm-finish-img" src="../assets/images/white-pendant-cluster.webp" alt="Cluster of white opal pendants hanging at different heights" width="1200" height="1000" loading="lazy">
+          <div class="hm-lens" aria-hidden="true"></div>
+          <span class="hm-zoom-hint"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Hover to inspect</span>
+        </div>
+        <div class="hm-finish-copy">
+          <span class="eyebrow">Design &amp; finish</span>
+          <h2 class="h2">Finish you can <em>feel</em></h2>
+          <p class="lead">Every surface is finished by hand in the atelier. Choose a finish to see how it catches the light.</p>
+          <div class="hm-swatches" role="group" aria-label="Choose a finish">
+            <button type="button" class="hm-sw is-on" aria-pressed="true" data-src="../assets/images/white-pendant-cluster.webp" data-name="Brushed brass" data-note="Brushed by hand with a satin finish. The warm, even glow of solid metal, with no shine to fight the room."><span class="hm-sw-dot" style="background:#B8865A"></span>Brushed brass</button>
+            <button type="button" class="hm-sw" aria-pressed="false" data-src="../assets/images/sphere-chandelier.webp" data-name="Hand-cut crystal" data-note="Each facet is cut and polished by hand, so the light breaks into soft, scattered sparkle across the ceiling."><span class="hm-sw-dot" style="background:#E9E6E1"></span>Hand-cut crystal</button>
+            <button type="button" class="hm-sw" aria-pressed="false" data-src="../assets/images/spiral-pendant.webp" data-name="Smoked glass" data-note="Blown and tinted in small batches. The smoke softens the bulb into a low, cosy glow."><span class="hm-sw-dot" style="background:#4A4640"></span>Smoked glass</button>
+            <button type="button" class="hm-sw" aria-pressed="false" data-src="../assets/images/paper-lanterns.webp" data-name="Hand-woven" data-note="Woven by hand from natural fibres. Light passes through the weave and turns the whole piece into a lantern."><span class="hm-sw-dot" style="background:#E8D9BE"></span>Hand-woven</button>
+          </div>
+          <div class="hm-finish-panel" aria-live="polite">
+            <h3 data-fname>Brushed brass</h3>
+            <p data-fnote>Brushed by hand with a satin finish. The warm, even glow of solid metal, with no shine to fight the room.</p>
+          </div>
+          <ul class="hm-meta">
+            <li><span><i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i></span>Hand-finished over nine passes</li>
+            <li><span><i class="fa-solid fa-gem" aria-hidden="true"></i></span>Inspected under daylight before dispatch</li>
+            <li><span><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>10-year finish warranty</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pinned horizontal reel -->
+    <section class="hm-reel-wrap" id="reel" data-reel>
+      <div class="hm-reel-sticky">
+        <div class="hm-reel-head">
+          <div><span class="eyebrow">Reel</span><h2 class="h2">Pieces we'd bring home</h2></div>
+          <a href="products.html" class="btn btn--dark magnetic">See all pieces <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="hm-reel-track">
+          <article class="hm-card">
+            <div class="media" style="--img: url('../images/spiral-pendant.webp')"></div>
+            <div class="hm-card-cap"><span>No. 01</span><h3>Spiral pendant</h3><p>From $480</p></div>
+          </article>
+          <article class="hm-card">
+            <div class="media" style="--img: url('../images/sphere-chandelier.webp')"></div>
+            <div class="hm-card-cap"><span>No. 02</span><h3>Sphere chandelier</h3><p>From $1,280</p></div>
+          </article>
+          <article class="hm-card">
+            <div class="media" style="--img: url('../images/brass-dome-pendants.webp')"></div>
+            <div class="hm-card-cap"><span>No. 03</span><h3>Brass dome trio</h3><p>From $760</p></div>
+          </article>
+          <article class="hm-card">
+            <div class="media" style="--img: url('../images/staircase-chandelier.webp')"></div>
+            <div class="hm-card-cap"><span>No. 04</span><h3>Staircase cascade</h3><p>From $2,400</p></div>
+          </article>
+          <article class="hm-card">
+            <div class="media" style="--img: url('../images/ornate-ceiling.webp')"></div>
+            <div class="hm-card-cap"><span>No. 05</span><h3>Ornate ceiling rose</h3><p>From $560</p></div>
+          </article>
+        </div>
+        <div class="hm-reel-bar" aria-hidden="true"><i></i></div>
+      </div>
+    </section>
+
+
+    <!-- Finish showcase: hover the image to inspect the surface -->
+    <section class="section hm-finish" id="finish-lab">
+      <div class="container">
+        <div class="hm-head">
+          <span class="eyebrow">Finish, up close</span>
+          <h2 class="h2">Every surface, <em>made to be touched</em></h2>
+          <p class="lead">Each piece passes through six hand-finishing stages. Pick a finish to compare, then move across the image to inspect the surface.</p>
+        </div>
+        <div class="fx-grid">
+          <div class="fx-list" role="tablist" aria-label="Finishes">
+            <button type="button" class="fx-btn is-on" role="tab" aria-selected="true" tabindex="0" style="--sw:#B8865A" data-life="25 years" data-tol="±0.2 mm" data-care="Wipe dry"><span class="sw" aria-hidden="true"></span><span><b>Brushed brass</b><small>Six-stage hand polish</small></span></button>
+            <button type="button" class="fx-btn" role="tab" aria-selected="false" tabindex="-1" style="--sw:#4A4640" data-life="30 years" data-tol="±0.1 mm" data-care="Dust weekly"><span class="sw" aria-hidden="true"></span><span><b>Smoked glass</b><small>Tinted, fused and polished</small></span></button>
+            <button type="button" class="fx-btn" role="tab" aria-selected="false" tabindex="-1" style="--sw:#F2EBDD" data-life="20 years" data-tol="±0.3 mm" data-care="Soft cloth"><span class="sw" aria-hidden="true"></span><span><b>Opal</b><small>Satin-matte, light-diffusing</small></span></button>
+            <button type="button" class="fx-btn" role="tab" aria-selected="false" tabindex="-1" style="--sw:#DDE3E6" data-life="Lifetime" data-tol="±0.05 mm" data-care="Lift-clean"><span class="sw" aria-hidden="true"></span><span><b>Crystal</b><small>Cut by hand, faceted</small></span></button>
+          </div>
+          <div>
+            <div class="fx-wrap" data-loupe>
+              <img class="fx-img is-on" src="../assets/images/modern-pendant-gallery.webp" alt="A gallery of modern pendant lights in brass, copper, glass and white finishes" width="1672" height="941">
+              <img class="fx-img" src="../assets/images/cage-pendant.webp" alt="Close-up of a smoked glass cage pendant">
+              <img class="fx-img" src="../assets/images/spiral-pendant.webp" alt="Close-up of an opal spiral pendant">
+              <img class="fx-img" src="../assets/images/sphere-chandelier.webp" alt="Close-up of cut crystal spheres">
+              <div class="fx-loupe" aria-hidden="true"></div>
+            </div>
+            <dl class="fx-specs">
+              <div><dt>Finish life</dt><dd data-spec-life>25 years</dd></div>
+              <div><dt>Tolerance</dt><dd data-spec-tol>±0.2 mm</dd></div>
+              <div><dt>Care</dt><dd data-spec-care>Wipe dry</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Raw casting to finished: drag to compare -->
+    <section class="section hm-reveal" id="reveal">
+      <div class="container">
+        <div class="hm-reveal-head" data-hm-reveal-head>
+          <span class="eyebrow">Craft in two frames</span>
+          <h2 class="h2">From raw casting to <em>hand-finished</em></h2>
+        </div>
+        <div class="hm-compare" style="--rv: 50%">
+          <img class="hm-cmp-base" src="../assets/images/brass-dome-pendants.webp" alt="Hand-finished brass dome pendants" loading="lazy">
+          <img class="hm-cmp-raw" src="../assets/images/brass-dome-pendants.webp" alt="" aria-hidden="true" loading="lazy">
+          <span class="hm-cmp-tag hm-cmp-tag--l">Raw casting</span>
+          <span class="hm-cmp-tag hm-cmp-tag--r">Hand-finished</span>
+          <span class="hm-cmp-line" aria-hidden="true"></span>
+        </div>
+        <div class="hm-cmp-ctrl">
+          <label for="hmRev">Drag to reveal the finish</label>
+          <input id="hmRev" class="hm-range" type="range" min="0" max="100" value="50">
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Quality meters -->
+    <section class="section fx-meters" id="craft">
+      <div class="container">
+        <div class="hm-head">
+          <span class="eyebrow">Quality, measured</span>
+          <h2 class="h2">The numbers behind the glow</h2>
+        </div>
+        <div class="fx-meter-grid">
+          <article class="fx-meter" style="--v:.98">
+            <span>Colour match</span>
+            <b><span data-hm-count="98">0</span>%</b>
+            <i></i>
+            <p>Batch-to-batch brass tone, checked under daylight and warm lamps.</p>
+          </article>
+          <article class="fx-meter" style="--v:.6">
+            <span>Hand-polish stages</span>
+            <b><span data-hm-count="6">0</span></b>
+            <i></i>
+            <p>Every surface is sanded, polished and inspected six times by hand.</p>
+          </article>
+          <article class="fx-meter" style="--v:.8">
+            <span>Warranty</span>
+            <b><span data-hm-count="10">0</span> yrs</b>
+            <i></i>
+            <p>Finish and wiring covered for a decade, for every piece we ship.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Light Studio: pick a light colour and watch the room change -->
+    <section class="section studio" id="studio">
+      <div class="container studio-grid">
+        <div class="studio-left">
+          <div class="studio-head">
+            <span class="eyebrow" data-reveal>Light studio</span>
+            <h2 class="h2" data-split>Choose the light your room will live in</h2>
+            <p class="lead" data-reveal>Pick a colour temperature, or mix your own, and see how it changes the room before you order.</p>
+          </div>
+        <div class="studio-preview" id="studioPreview" aria-label="Live light preview. Click to cycle colours.">
+          <div class="media" style="--img: url('../images/studio-dining-pendant.jpg')"></div>
+          <div class="studio-tint" aria-hidden="true"></div>
+          <div class="studio-glow" aria-hidden="true"></div>
+          <div class="studio-bulb" aria-hidden="true"></div>
+          <span class="studio-label" id="studioLabel">Warm · 2700K</span>
+          <span class="studio-hint">Click to cycle</span>
+        </div>
+        </div>
+
+        <div class="studio-controls">
+
+          <div class="studio-group">
+            <span>Colour temperature</span>
+            <div class="studio-row">
+            <div class="swatches" role="group" aria-label="Light colour presets">
+              <button class="swatch" type="button" data-swatch data-name="Candle" data-kelvin="2200K" data-hex="#FFB870" aria-pressed="false" style="--c: #FFB870"><span class="swatch-dot"></span><strong>Candle</strong><small>2200K</small></button>
+              <button class="swatch is-active" type="button" data-swatch data-name="Warm" data-kelvin="2700K" data-hex="#FFD9A0" aria-pressed="true" style="--c: #FFD9A0"><span class="swatch-dot"></span><strong>Warm</strong><small>2700K</small></button>
+              <button class="swatch" type="button" data-swatch data-name="Neutral" data-kelvin="3500K" data-hex="#FFEBC8" aria-pressed="false" style="--c: #FFEBC8"><span class="swatch-dot"></span><strong>Neutral</strong><small>3500K</small></button>
+              <button class="swatch" type="button" data-swatch data-name="Cool" data-kelvin="4000K" data-hex="#E6F0FF" aria-pressed="false" style="--c: #E6F0FF"><span class="swatch-dot"></span><strong>Cool</strong><small>4000K</small></button>
+              <button class="swatch" type="button" data-swatch data-name="Daylight" data-kelvin="5500K" data-hex="#CFE3FF" aria-pressed="false" style="--c: #CFE3FF"><span class="swatch-dot"></span><strong>Daylight</strong><small>5500K</small></button>
+            </div>
+          <div class="studio-group">
+            <span>Or mix your own</span>
+            <div class="custom-row">
+              <input type="color" id="studioCustom" value="#FFD9A0" aria-label="Pick a custom light colour">
+              <span>Pick any colour to tint the light.</span>
+            </div>
+          </div>
+          </div>
+          </div>
+
+          <div class="studio-group">
+            <span>Brightness</span>
+            <div class="brightness-row">
+              <input type="range" id="studioBrightness" min="20" max="100" value="85" aria-label="Light brightness">
+              <output id="studioBrightnessOut" for="studioBrightness">85%</output>
+            </div>
+          </div>
+
+          <dl class="studio-readout">
+            <div><dt>Finish</dt><dd id="studioName">Warm</dd></div>
+            <div><dt>Temperature</dt><dd id="studioKelvin">2700K</dd></div>
+            <div><dt>Hex</dt><dd id="studioHex">#FFD9A0</dd></div>
+          </dl>
+
+          <a href="contact.html" class="btn btn--gold magnetic studio-cta" id="studioRequest">Request this finish <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quality -->
+    <section class="section hm-quality" id="quality">
+      <div class="container">
+        <div class="hm-head">
+          <span class="eyebrow">Quality</span>
+          <h2 class="h2">Made to be <em>kept</em></h2>
+        </div>
+        <div class="hm-qgrid">
+          <article class="hm-qcard"><span class="hm-qicon"><i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i></span><b>9</b><h3>Hand passes</h3><p>Every surface is brushed, polished and checked by hand before it leaves the atelier.</p></article>
+          <article class="hm-qcard"><span class="hm-qicon"><i class="fa-solid fa-gem" aria-hidden="true"></i></span><b>3</b><h3>Brightness levels tested</h3><p>Each fixture is lit at three levels so the glow is checked before delivery.</p></article>
+          <article class="hm-qcard"><span class="hm-qicon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span><b>10</b><h3>Year finish warranty</h3><p>If the finish wears under normal use, we repair or replace it.</p></article>
+          <article class="hm-qcard"><span class="hm-qicon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></span><b>100%</b><h3>Recyclable packaging</h3><p>Boxes and inserts are paper-based, so unpacking leaves nothing behind.</p></article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Statement band -->
+    <section class="fx-statement" id="statement">
+      <div class="container">
+        <p class="fx-statement-text">Light, <span>finished</span> by hand. <span class="fx-outline">Then tested</span> until it's right.</p>
+        <a href="contact.html" class="btn btn--gold magnetic">Book a finish consultation <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- Footer (identical on every page) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="foot-brand">
+          <a href="index.html" class="logo" aria-label="Aurelle home">
+            <span class="logo-icon"><i class="fa-solid fa-lightbulb"></i></span>
+            <span class="logo-text">Aurelle<small>Lighting &amp; Chandeliers</small></span>
+          </a>
+          <p>Handcrafted lighting for considered interiors, made in small batches.</p>
+          <div class="socials">
+            <a href="404.html" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="404.html" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="404.html" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Shop</h4>
+          <ul>
+            <li><a href="services.html">Chandeliers</a></li>
+            <li><a href="services.html">Pendants</a></li>
+            <li><a href="services.html">Wall &amp; Sconces</a></li>
+            <li><a href="services.html">Table &amp; Floor</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Studio</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Journal</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Contact Us</h4>
+          <ul class="foot-contact">
+            <li><i class="fa-solid fa-phone"></i><span>+91 44 4000 1234</span></li>
+            <li><i class="fa-solid fa-envelope"></i><span>studio@aurelle.example</span></li>
+            <li><i class="fa-solid fa-location-dot"></i><span>742 Evergreen Terrace, Apt 4B<br>Springfield, IL 62704<br>United States</span></li>
+          </ul>
+        </div>
+        <div class="foot-cta">
+          <span class="foot-eyebrow">Let's create something beautiful</span>
+          <h3 class="foot-title">Your light. Our craftsmanship.</h3>
+          <a href="contact.html" class="foot-btn">Start your project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>&copy; 2026 Aurelle Lighting. All rights reserved.</span>
+        <span class="foot-legal"><a href="#">Privacy</a><a href="#">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top (appears after the hero) -->
+  <!-- Shop drawer (cart + wishlist) -->
+  <div class="drawer-overlay" id="drawerOverlay" data-close-drawer></div>
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawerTitle">
+    <div class="drawer-head">
+      <h3 id="drawerTitle">Your cart</h3>
+      <button class="drawer-close" type="button" data-close-drawer aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <ul class="drawer-list" id="drawerList"></ul>
+    <div class="drawer-foot">
+      <span class="drawer-total" id="drawerTotal"></span>
+      <button class="btn btn--dark" type="button" data-close-drawer>Continue shopping</button>
+    </div>
+  </aside>
+
+  <button class="back-to-top" id="backTop" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- Scripts: GSAP + ScrollTrigger → AOS → Lenis → main.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

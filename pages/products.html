@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop Aurelle lighting by room and style. Clear prices, finishes, sizes and lead times for every piece.">
+  <title>Products | Aurelle</title>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body class="products-page">
+
+  <div class="loader" aria-hidden="true"><span class="loader-mark">Aurelle</span></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="Aurelle home">
+        <span class="logo-icon"><i class="fa-solid fa-lightbulb"></i></span>
+        <span class="logo-text">Aurelle<small>Lighting &amp; Chandeliers</small></span>
+      </a>
+      <nav class="main-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li class="has-dropdown">
+            <a href="index.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Home <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="index.html">Home One <span class="nav-tag">Classic</span></a></li>
+              <li><a href="home-2.html">Home Two <span class="nav-tag">Studio</span></a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="products.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false" aria-current="page">Products <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i></a>
+            <ul class="dropdown dropdown--split">
+              <li class="dd-all"><a href="products.html">All products</a></li>
+              <li class="dd-col"><span class="dd-head">By room</span>
+                <ul>
+                  <li><a href="products.html?room=living#shop">Living room</a></li>
+                  <li><a href="products.html?room=dining#shop">Dining room</a></li>
+                  <li><a href="products.html?room=bedroom#shop">Bedroom</a></li>
+                  <li><a href="products.html?room=foyer#shop">Foyer</a></li>
+                  <li><a href="products.html?room=stairwell#shop">Stairwell</a></li>
+                </ul>
+              </li>
+              <li class="dd-col"><span class="dd-head">By style</span>
+                <ul>
+                  <li><a href="products.html?style=classic#shop">Classical</a></li>
+                  <li><a href="products.html?style=contemporary#shop">Contemporary</a></li>
+                  <li><a href="products.html?style=organic#shop">Organic</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li><a href="lighting-guide.html">Lighting Guide</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-shop-mobile"><a href="products.html" class="btn btn--gold">Shop Now</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="icon-btn icon-badge" type="button" data-open-drawer="wish" aria-label="Open wishlist"><i class="fa-regular fa-heart"></i><span class="badge" data-badge="wish" data-zero="true">0</span></button>
+        <button class="icon-btn icon-badge" type="button" data-open-drawer="cart" aria-label="Open cart"><i class="fa-solid fa-bag-shopping"></i><span class="badge" data-badge="cart" data-zero="true">0</span></button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn dir-toggle" id="dirToggle" type="button" aria-label="Switch to right-to-left layout" aria-pressed="false">RTL</button>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+        <a href="products.html" class="btn btn--gold nav-shop">Shop Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO: same height as the other heroes -->
+    <section class="hero hero--page pr-hero" data-hero>
+      <div class="container pr-hero-grid">
+        <div class="pr-hero-copy">
+          <span class="eyebrow hero-fade">The collection</span>
+          <h1 class="display" data-split>The right light for every room</h1>
+          <p class="lead hero-fade">Shop by the room you are lighting or the style you live in. Every piece is made to order in our atelier, with clear prices, finishes and lead times.</p>
+          <div class="hero-actions hero-fade">
+            <a href="#shop-room" class="btn btn--ghost">Shop by room <i class="fa-solid fa-arrow-down"></i></a>
+            <a href="#shop-style" class="btn btn--gold">Shop by style <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <figure class="pr-hero-art hero-fade">
+          <div class="pr-frame"><div class="media" style="--img: url('../images/products-hero-chandelier.webp')" role="img" aria-label="A gold-tinted crystal chandelier hanging in a bright hall"></div></div>
+        </figure>
+      </div>
+      <span class="scroll-cue" aria-hidden="true">Scroll</span>
+    </section>
+
+    <!-- SHOP BY ROOM -->
+    <section class="section bg-white" id="shop-room" style="padding-bottom: 0">
+      <div class="container">
+        <div style="max-width: 640px">
+          <span class="eyebrow" data-reveal>Shop by room</span>
+          <h2 class="h2" data-split>Start with the room you are lighting.</h2>
+        </div>
+        <div class="pp-tiles" style="margin-top: clamp(32px, 4vw, 56px)">
+          <a class="pp-tile" href="products.html?room=living#shop"><img src="../assets/images/products-room-living.webp" alt=""><span>Living room</span></a>
+          <a class="pp-tile" href="products.html?room=dining#shop"><img src="../assets/images/products-room-dining.webp" alt=""><span>Dining room</span></a>
+          <a class="pp-tile" href="products.html?room=bedroom#shop"><img src="../assets/images/products-room-bedroom.webp" alt=""><span>Bedroom</span></a>
+          <a class="pp-tile" href="products.html?room=foyer#shop"><img src="../assets/images/products-room-foyer.webp" alt=""><span>Foyer</span></a>
+          <a class="pp-tile" href="products.html?room=stairwell#shop"><img src="../assets/images/products-room-stairwell.webp" alt=""><span>Stairwell</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOP BY STYLE -->
+    <section class="section bg-ivory" id="shop-style" style="padding-top: clamp(60px, 8vw, 110px); padding-bottom: 0">
+      <div class="container">
+        <div style="max-width: 640px">
+          <span class="eyebrow" data-reveal>Shop by style</span>
+          <h2 class="h2" data-split>Find the look that suits your home.</h2>
+        </div>
+        <div class="pp-tiles pp-tiles--styles" style="margin-top: clamp(32px, 4vw, 56px)">
+          <a class="pp-tile" href="products.html?style=classic#shop"><img src="../assets/images/pexels-caio-mantovani-97605853-28678990.webp" alt=""><span>Classical</span></a>
+          <a class="pp-tile" href="products.html?style=contemporary#shop"><img src="../assets/images/products-style-contemporary.webp" alt=""><span>Contemporary</span></a>
+          <a class="pp-tile" href="products.html?style=organic#shop"><img src="../assets/images/products-style-organic.webp" alt=""><span>Organic</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE SHOP: filters, sorting and product cards -->
+    <section class="section bg-white" id="shop" style="padding-top: clamp(70px, 9vw, 120px)">
+      <div class="container">
+        <div style="max-width: 640px">
+          <span class="eyebrow" data-reveal>All pieces</span>
+          <h2 class="h2" data-split>Browse and buy.</h2>
+          <p class="lead" data-reveal>Open any piece to choose its size and finish, see the full specification and add it to your cart.</p>
+        </div>
+
+        <div class="pp-filters" role="group" aria-label="Filter products" style="margin-top: clamp(32px, 4vw, 52px)">
+          <div class="pp-chiprow">
+            <span class="pp-label">Room</span>
+            <button class="pp-chip" type="button" data-filter="room" data-value="" aria-pressed="true">All rooms</button>
+            <button class="pp-chip" type="button" data-filter="room" data-value="living" aria-pressed="false">Living</button>
+            <button class="pp-chip" type="button" data-filter="room" data-value="dining" aria-pressed="false">Dining</button>
+            <button class="pp-chip" type="button" data-filter="room" data-value="bedroom" aria-pressed="false">Bedroom</button>
+            <button class="pp-chip" type="button" data-filter="room" data-value="foyer" aria-pressed="false">Foyer</button>
+            <button class="pp-chip" type="button" data-filter="room" data-value="stairwell" aria-pressed="false">Stairwell</button>
+          </div>
+          <div class="pp-chiprow">
+            <span class="pp-label">Style</span>
+            <button class="pp-chip" type="button" data-filter="style" data-value="" aria-pressed="true">All styles</button>
+            <button class="pp-chip" type="button" data-filter="style" data-value="classic" aria-pressed="false">Classical</button>
+            <button class="pp-chip" type="button" data-filter="style" data-value="contemporary" aria-pressed="false">Contemporary</button>
+            <button class="pp-chip" type="button" data-filter="style" data-value="organic" aria-pressed="false">Organic</button>
+          </div>
+          <div class="pp-chiprow">
+            <span class="pp-label">Type</span>
+            <button class="pp-chip" type="button" data-filter="type" data-value="" aria-pressed="true">All types</button>
+            <button class="pp-chip" type="button" data-filter="type" data-value="chandelier" aria-pressed="false">Chandeliers</button>
+            <button class="pp-chip" type="button" data-filter="type" data-value="pendant" aria-pressed="false">Pendants</button>
+            <button class="pp-chip" type="button" data-filter="type" data-value="wall" aria-pressed="false">Wall lights</button>
+            <button class="pp-chip" type="button" data-filter="type" data-value="table" aria-pressed="false">Table &amp; floor</button>
+          </div>
+          <div class="pp-toolbar">
+            <p class="pp-count" id="shopCount" aria-live="polite"></p>
+            <label class="pp-select">Sort by
+              <select id="shopSort">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
+                <option value="name">Name</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="pp-grid" id="shopGrid"></div>
+        <p class="pp-empty" id="shopEmpty" hidden>No pieces match these filters yet. Try another room or style, or <a href="products.html#shop" style="color: var(--gold)">see everything</a>.</p>
+      </div>
+    </section>
+
+    <!-- BUYING CONFIDENCE -->
+    <section class="section bg-ivory" style="padding-top: 0">
+      <div class="container">
+        <div class="pp-assure">
+          <div data-reveal><i class="fa-solid fa-calendar-check" aria-hidden="true"></i><h3>Made to order</h3><p>Each piece is made in our atelier and ships in 3 to 4 weeks, with the lead time shown before you buy.</p></div>
+          <div data-reveal><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><h3>10-year warranty</h3><p>The frame and electrics are covered for ten years, and finishes can be restored by our team.</p></div>
+          <div data-reveal><i class="fa-solid fa-rotate-left" aria-hidden="true"></i><h3>30-day returns</h3><p>Changed your mind about the finish or size? Return unused pieces within 30 days.</p></div>
+          <div data-reveal><i class="fa-solid fa-comments" aria-hidden="true"></i><h3>Design help</h3><p>Not sure what suits your room? Book a free consultation with one of our designers.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PRODUCT SHEET: opens from any product. Size, finish and quantity, then add to cart -->
+  <div class="pm" id="productModal" role="dialog" aria-modal="true" aria-labelledby="pmName" aria-hidden="true">
+    <div class="pm-scrim" data-pm-close></div>
+    <div class="pm-panel">
+      <button class="pm-close" type="button" data-pm-close aria-label="Close product details"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      <div class="pm-grid">
+        <div class="pm-media"><img id="pmImg" src="" alt=""></div>
+        <div class="pm-info">
+          <span class="pp-cat" id="pmCat"></span>
+          <h2 id="pmName"></h2>
+          <p class="pm-short" id="pmShort"></p>
+          <div class="pm-price"><strong id="pmPrice"></strong><span>Made to order · ships in 3–4 weeks</span></div>
+
+          <fieldset class="pm-opt">
+            <legend>Size</legend>
+            <div class="pm-chips" id="pmSizes"></div>
+          </fieldset>
+
+          <fieldset class="pm-opt">
+            <legend>Finish: <span id="pmFinishName"></span></legend>
+            <div class="pm-swatches" id="pmFinishes"></div>
+          </fieldset>
+
+          <div class="pm-buy">
+            <div class="pm-qty" role="group" aria-label="Quantity">
+              <button type="button" data-qty="-1" aria-label="Decrease quantity">&minus;</button>
+              <output id="pmQty" aria-live="polite">1</output>
+              <button type="button" data-qty="1" aria-label="Increase quantity">+</button>
+            </div>
+            <button class="btn btn--gold pm-add" type="button" id="pmAdd" data-add-id="" data-name="" data-price="">Add to cart <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></button>
+            <button class="icon-btn pm-wish" type="button" id="pmWish" data-wish-id="" data-name="" data-price="" aria-label="Save to wishlist" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+          </div>
+
+          <ul class="pm-list" id="pmHL"></ul>
+
+          <ul class="pm-list">
+            <li><i class="fa-solid fa-calendar-check" aria-hidden="true"></i><span>Made to order in our atelier, ships in 3 to 4 weeks.</span></li>
+            <li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><span>10-year warranty on the frame and electrics.</span></li>
+            <li><i class="fa-solid fa-rotate-left" aria-hidden="true"></i><span>30-day returns on unused pieces.</span></li>
+          </ul>
+
+          <dl class="pm-specs" id="pmSpecs"></dl>
+
+          <p class="pm-help">Not sure which size or finish suits your room? <a href="contact.html">Book a free design consultation</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="foot-brand">
+          <a href="index.html" class="logo" aria-label="Aurelle home">
+            <span class="logo-icon"><i class="fa-solid fa-lightbulb"></i></span>
+            <span class="logo-text">Aurelle<small>Lighting &amp; Chandeliers</small></span>
+          </a>
+          <p>Handcrafted lighting for considered interiors, made in small batches.</p>
+          <div class="socials">
+            <a href="404.html" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="404.html" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="404.html" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Shop</h4>
+          <ul>
+            <li><a href="services.html">Chandeliers</a></li>
+            <li><a href="services.html">Pendants</a></li>
+            <li><a href="services.html">Wall &amp; Sconces</a></li>
+            <li><a href="services.html">Table &amp; Floor</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Studio</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Journal</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Contact Us</h4>
+          <ul class="foot-contact">
+            <li><i class="fa-solid fa-phone"></i><span>+91 44 4000 1234</span></li>
+            <li><i class="fa-solid fa-envelope"></i><span>studio@aurelle.example</span></li>
+            <li><i class="fa-solid fa-location-dot"></i><span>742 Evergreen Terrace, Apt 4B<br>Springfield, IL 62704<br>United States</span></li>
+          </ul>
+        </div>
+        <div class="foot-cta">
+          <span class="foot-eyebrow">Let's create something beautiful</span>
+          <h3 class="foot-title">Your light. Our craftsmanship.</h3>
+          <a href="contact.html" class="foot-btn">Start your project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>&copy; 2026 Aurelle Lighting. All rights reserved.</span>
+        <span class="foot-legal"><a href="#">Privacy</a><a href="#">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shop drawer (cart + wishlist) -->
+  <div class="drawer-overlay" id="drawerOverlay" data-close-drawer></div>
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawerTitle">
+    <div class="drawer-head">
+      <h3 id="drawerTitle">Your cart</h3>
+      <button class="drawer-close" type="button" data-close-drawer aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <ul class="drawer-list" id="drawerList"></ul>
+    <div class="drawer-foot">
+      <span class="drawer-total" id="drawerTotal"></span>
+      <button class="btn btn--dark" type="button" data-close-drawer>Continue shopping</button>
+    </div>
+  </aside>
+
+  <button class="back-to-top" id="backTop" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

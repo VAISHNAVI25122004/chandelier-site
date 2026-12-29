@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Aurelle — book a consultation, visit the showroom or ask a question.">
+  <title>Contact | Aurelle</title>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <div class="loader" aria-hidden="true"><span class="loader-mark">Aurelle</span></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="Aurelle home">
+        <span class="logo-icon"><i class="fa-solid fa-lightbulb"></i></span>
+        <span class="logo-text">Aurelle<small>Lighting &amp; Chandeliers</small></span>
+      </a>
+      <nav class="main-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li class="has-dropdown">
+            <a href="index.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Home <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="index.html">Home One <span class="nav-tag">Classic</span></a></li>
+              <li><a href="home-2.html">Home Two <span class="nav-tag">Studio</span></a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="products.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Products <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i></a>
+            <ul class="dropdown dropdown--split">
+              <li class="dd-all"><a href="products.html">All products</a></li>
+              <li class="dd-col"><span class="dd-head">By room</span>
+                <ul>
+                  <li><a href="products.html?room=living#shop">Living room</a></li>
+                  <li><a href="products.html?room=dining#shop">Dining room</a></li>
+                  <li><a href="products.html?room=bedroom#shop">Bedroom</a></li>
+                  <li><a href="products.html?room=foyer#shop">Foyer</a></li>
+                  <li><a href="products.html?room=stairwell#shop">Stairwell</a></li>
+                </ul>
+              </li>
+              <li class="dd-col"><span class="dd-head">By style</span>
+                <ul>
+                  <li><a href="products.html?style=classic#shop">Classical</a></li>
+                  <li><a href="products.html?style=contemporary#shop">Contemporary</a></li>
+                  <li><a href="products.html?style=organic#shop">Organic</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li><a href="lighting-guide.html">Lighting Guide</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li class="nav-shop-mobile"><a href="products.html" class="btn btn--gold">Shop Now</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="icon-btn icon-badge" type="button" data-open-drawer="wish" aria-label="Open wishlist"><i class="fa-regular fa-heart"></i><span class="badge" data-badge="wish" data-zero="true">0</span></button>
+        <button class="icon-btn icon-badge" type="button" data-open-drawer="cart" aria-label="Open cart"><i class="fa-solid fa-bag-shopping"></i><span class="badge" data-badge="cart" data-zero="true">0</span></button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn dir-toggle" id="dirToggle" type="button" aria-label="Switch to right-to-left layout" aria-pressed="false">RTL</button>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+        <a href="products.html" class="btn btn--gold nav-shop">Shop Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero ct-hero" data-hero aria-labelledby="ctHeroTitle">
+      <div class="ct-hero-bg" aria-hidden="true">
+        <span class="ct-beam"></span><span class="ct-beam ct-beam--b"></span><span class="ct-beam ct-beam--c"></span>
+      </div>
+      <div class="container ct-hero-grid">
+        <div class="ct-hero-copy">
+          <span class="eyebrow hero-fade">Contact</span>
+          <h1 id="ctHeroTitle" class="display" data-split>Let us light your next room</h1>
+          <p class="lead hero-fade">Visit the showroom, book a consultation or simply ask a question. A designer will reply within two working days.</p>
+          <div class="hero-actions hero-fade">
+            <a class="btn btn--gold" href="#ct-slots">Book a consultation <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn--ghost" href="#ct-form">Send a message</a>
+          </div>
+          <ul class="ct-hero-facts hero-fade">
+            <li><b>45 min</b> studio consultation</li>
+            <li><b>Free</b> first design call</li>
+            <li><b>2 days</b> to reply</li>
+          </ul>
+        </div>
+        <figure class="ct-hero-art hero-fade">
+          <div class="hero-media ct-arch"><div class="media" style="--img: url('../images/kitchen-island.webp')" role="img" aria-label="A kitchen island lit by pendant lights"></div></div>
+        </figure>
+      </div>
+      <span class="scroll-cue" aria-hidden="true">Scroll</span>
+    </section>
+
+    <!-- 1 · Inside the atelier -->
+    <section class="section ct-atelier" id="ct-atelier">
+      <div class="container">
+        <div class="ct-head">
+          <span class="eyebrow">Inside the atelier</span>
+          <h2 class="h2">Where every piece is <em>made</em></h2>
+        </div>
+        <div class="ct-shots">
+          <figure class="ct-shot"><div class="media" style="--img: url('../images/brass-dome-pendants.webp')"></div><figcaption>Polishing bench</figcaption></figure>
+          <figure class="ct-shot"><div class="media" style="--img: url('../images/cage-pendant.webp')"></div><figcaption>Assembly</figcaption></figure>
+          <figure class="ct-shot"><div class="media" style="--img: url('../images/kitchen-island.webp')"></div><figcaption>Testing room</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 · Find us: a live map that follows the studio you pick -->
+    <section class="section ct-visit" id="ct-visit">
+      <div class="container">
+        <div class="ct-head">
+          <span class="eyebrow">Find us</span>
+          <h2 class="h2">Three rooms to <em>see the light</em></h2>
+          <p class="lead">Pick a studio to see its address, hours and how to reach the team before you visit.</p>
+        </div>
+        <div class="ct-visit-grid">
+          <div>
+            <div class="ct-tabs" role="tablist" aria-label="Locations">
+              <button type="button" class="ct-tab" role="tab" aria-selected="true" tabindex="0">Springfield studio</button>
+              <button type="button" class="ct-tab" role="tab" aria-selected="false" tabindex="-1">Chicago showroom</button>
+              <button type="button" class="ct-tab" role="tab" aria-selected="false" tabindex="-1">Mumbai atelier</button>
+            </div>
+            <div class="ct-loc" data-loc-panel data-q="742 Evergreen Terrace, Apt 4B, Springfield, IL 62704" data-label="Springfield studio">
+              <h3>Springfield studio</h3>
+              <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> 742 Evergreen Terrace, Apt 4B, Springfield, IL 62704</p>
+              <p><i class="fa-solid fa-clock" aria-hidden="true"></i> Mon–Sat, 10:00–19:00</p>
+            </div>
+            <div class="ct-loc" data-loc-panel hidden data-q="100 Riverside Plaza, Chicago, IL 60606" data-label="Chicago showroom">
+              <h3>Chicago showroom</h3>
+              <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> 100 Riverside Plaza, Chicago, IL 60606</p>
+              <p><i class="fa-solid fa-clock" aria-hidden="true"></i> Tue–Sun, 11:00–20:00</p>
+            </div>
+            <div class="ct-loc" data-loc-panel hidden data-q="Bandra West, Mumbai 400050" data-label="Mumbai atelier">
+              <h3>Mumbai atelier</h3>
+              <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Bandra West, Mumbai 400050</p>
+              <p><i class="fa-solid fa-clock" aria-hidden="true"></i> Mon–Sat, 10:00–18:30</p>
+            </div>
+          </div>
+          <div class="ct-map-wrap" data-aos="fade-up">
+            <div class="ct-map">
+              <iframe id="ctMapFrame" title="Map of the Springfield studio" src="https://www.google.com/maps?q=742+Evergreen+Terrace,+Apt+4B,+Springfield,+IL+62704&amp;output=embed" width="100%" height="100%" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+            <a class="ct-open" id="ctMapOpen" href="https://www.google.com/maps/search/?api=1&amp;query=742+Evergreen+Terrace,+Apt+4B,+Springfield,+IL+62704" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Open in Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · Consultation steps with a scroll-filled rail -->
+    <section class="section ct-steps" id="ct-steps">
+      <div class="container">
+        <div class="ct-head">
+          <span class="eyebrow">The process</span>
+          <h2 class="h2">How a consultation <em>works</em></h2>
+        </div>
+        <div class="ct-steps-grid">
+        <div class="ct-track-wrap">
+          <div class="ct-rail" aria-hidden="true"><i></i></div>
+          <ol class="ct-stepsl">
+            <li class="ct-step is-on"><span class="ct-num">01</span><div><h3>Tell us about the room</h3><p>Send a few photos, the room size and the light you want to feel when you walk in.</p></div></li>
+            <li class="ct-step"><span class="ct-num">02</span><div><h3>Walk through the plan</h3><p>A designer takes you through a plan on a call, or in person at the studio.</p></div></li>
+            <li class="ct-step"><span class="ct-num">03</span><div><h3>Preview the fixture</h3><p>We show the piece in your room with the finish and brightness you have chosen.</p></div></li>
+            <li class="ct-step"><span class="ct-num">04</span><div><h3>Made, hung and checked</h3><p>Your piece is hand-finished and delivered, and we confirm the hanging height with you.</p></div></li>
+          </ol>
+        </div>
+        <aside class="ct-aside" data-aos="fade-up" aria-label="Studio photo">
+          <figure class="ct-aside-img">
+            <div class="media" style="--img: url('../images/living-room-lamp.webp')" role="img" aria-label="A lit pendant over a living room seating area"></div>
+          </figure>
+        </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · Book a time: a three-step flow (day, time, confirm) -->
+    <section class="section ct-slots" id="ct-slots">
+      <div class="container">
+        <div class="ct-head">
+          <span class="eyebrow">Book a time</span>
+          <h2 class="h2">Pick a day and <em>time</em></h2>
+          <p class="lead">Consultations last 45 minutes. Choose a slot, then we will confirm it from the form below.</p>
+        </div>
+        <ol class="bk-steps" data-steps>
+          <li class="bk-step is-active" data-step="0"><button type="button" class="bk-step-btn" data-go="0" aria-current="step"><span class="bk-step-n">1</span><span class="bk-step-t">Choose a day</span></button></li>
+          <li class="bk-step" data-step="1"><button type="button" class="bk-step-btn" data-go="1" disabled><span class="bk-step-n">2</span><span class="bk-step-t">Choose a time</span></button></li>
+          <li class="bk-step" data-step="2"><button type="button" class="bk-step-btn" data-go="2" disabled><span class="bk-step-n">3</span><span class="bk-step-t">Confirm</span></button></li>
+        </ol>
+
+        <div class="bk-panel is-on" data-panel="0">
+          <div class="bk-days" data-days></div>
+        </div>
+
+        <div class="bk-panel" data-panel="1" hidden>
+          <div class="bk-panel-head">
+            <button type="button" class="bk-back" data-back="0"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to days</button>
+            <p class="bk-panel-date" data-date-title></p>
+          </div>
+          <div class="bk-times" data-times></div>
+        </div>
+
+        <div class="bk-panel" data-panel="2" hidden>
+          <div class="bk-confirm">
+            <div class="bk-confirm-info">
+              <span class="bk-kicker">Your consultation</span>
+              <p class="bk-when" data-summary aria-live="polite"></p>
+              <p class="bk-confirm-note"><i class="fa-regular fa-clock" aria-hidden="true"></i> 45 minutes with a designer. The first design call is free.</p>
+            </div>
+            <div class="bk-confirm-actions">
+              <button type="button" class="bk-back" data-back="1"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Change time</button>
+              <button type="button" class="bk-go magnetic" data-book>Continue to the form <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · Ways to reach us: a bento of contact routes -->
+    <section class="section ct-channels" id="ct-channels">
+      <div class="container">
+        <div class="ct-head">
+          <span class="eyebrow">Ways to reach us</span>
+          <h2 class="h2">Choose what <em>suits</em> you</h2>
+          <p class="lead">Four easy routes. Call for a quick answer, write when you have details, or book a time.</p>
+        </div>
+        <div class="ct-bento">
+          <article class="ct-bc ct-bc--call" data-aos="fade-up">
+            <span class="ct-ring"><span class="ct-ring-ico"><i class="fa-solid fa-phone" aria-hidden="true"></i></span></span>
+            <div class="ct-bc-body">
+              <span class="ct-kicker">Call the studio</span>
+              <p class="ct-big">+91 44 4000 1234</p>
+              <p>Mon–Sat, 10:00–19:00</p>
+            </div>
+            <div class="ct-bc-actions">
+              <a class="ct-pill" href="tel:+914440001234"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call now</a>
+              <button type="button" class="ct-copy" data-copy="+91 44 4000 1234"><i class="fa-regular fa-copy" aria-hidden="true"></i> <span class="ct-copy-txt">Copy number</span></button>
+            </div>
+          </article>
+          <article class="ct-bc" data-aos="fade-up" data-aos-delay="80">
+            <span class="ct-bc-ico"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+            <h3>Write to us</h3>
+            <p class="ct-bc-val">studio@aurelle.example</p>
+            <div class="ct-bc-actions">
+              <a class="ct-pill ct-pill--light" href="mailto:studio@aurelle.example"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>
+              <button type="button" class="ct-copy" data-copy="studio@aurelle.example"><i class="fa-regular fa-copy" aria-hidden="true"></i> <span class="ct-copy-txt">Copy email</span></button>
+            </div>
+          </article>
+          <article class="ct-bc" data-aos="fade-up" data-aos-delay="160">
+            <span class="ct-bc-ico"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
+            <h3>Send a message</h3>
+            <p>Replies within two working days.</p>
+            <a class="ct-link" href="#ct-form">Use the form <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="ct-bc ct-bc--book" data-aos="fade-up" data-aos-delay="240">
+            <span class="ct-bc-ico"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></span>
+            <h3>Book a visit</h3>
+            <p>Choose a slot and we will confirm it within a day.</p>
+            <a class="ct-link" href="#ct-slots">Pick a time <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · Questions -->
+    <section class="section ct-faq" id="ct-faq">
+      <div class="container">
+        <div class="ct-head">
+          <span class="eyebrow">Questions</span>
+          <h2 class="h2">Answered before <em>you ask</em></h2>
+        </div>
+        <div class="ct-faq-list">
+          <div class="ct-qi">
+            <button type="button" class="ct-q" aria-expanded="true" aria-controls="ct-a1">Is the consultation free? <i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+            <p class="ct-a" id="ct-a1">Yes. The first design call and room review are free, with no obligation to order.</p>
+          </div>
+          <div class="ct-qi">
+            <button type="button" class="ct-q" aria-expanded="false" aria-controls="ct-a2">How long does a bespoke piece take? <i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+            <p class="ct-a" id="ct-a2" hidden>Most pieces are ready within six to eight weeks, depending on finish and size.</p>
+          </div>
+          <div class="ct-qi">
+            <button type="button" class="ct-q" aria-expanded="false" aria-controls="ct-a3">Can you match my existing fittings? <i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+            <p class="ct-a" id="ct-a3" hidden>Yes. Send a photo of your current fittings and we will suggest matching metals and glass.</p>
+          </div>
+          <div class="ct-qi">
+            <button type="button" class="ct-q" aria-expanded="false" aria-controls="ct-a4">Do you install the fixtures? <i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+            <p class="ct-a" id="ct-a4" hidden>We can hang them for a fixed fee, or share a hanging guide for your electrician.</p>
+          </div>
+          <div class="ct-qi">
+            <button type="button" class="ct-q" aria-expanded="false" aria-controls="ct-a5">What is your returns policy? <i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+            <p class="ct-a" id="ct-a5" hidden>Made-to-order pieces can be changed before production. Standard items can be returned within 30 days.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 · Showroom: visit us in person and send a message -->
+    <section class="section cf-section" id="ct-form">
+      <div class="container cf-grid">
+        <aside class="cf-info">
+          <span class="eyebrow">Showroom</span>
+          <h2 class="h2">Visit us <em>in person</em></h2>
+          <ul class="cf-list">
+            <li><span class="cf-ico"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span><div><b>Address</b><p>742 Evergreen Terrace, Apt 4B, Springfield, IL 62704, United States</p></div></li>
+            <li><span class="cf-ico"><i class="fa-solid fa-phone" aria-hidden="true"></i></span><div><b>Telephone</b><a href="tel:+914440001234">+91 44 4000 1234</a></div></li>
+            <li><span class="cf-ico"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span><div><b>Email</b><a href="mailto:studio@aurelle.example">studio@aurelle.example</a></div></li>
+            <li><span class="cf-ico"><i class="fa-solid fa-clock" aria-hidden="true"></i></span><div><b>Hours</b><p>Mon–Sat, 10:00–19:00</p></div></li>
+          </ul>
+          <p class="cf-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Booking a consultation first gives you the most time with a designer.</p>
+        </aside>
+
+        <div class="cf-card">
+          <header class="cf-card-head">
+            <span class="eyebrow">Send a message</span>
+            <h3>Tell us about your room</h3>
+            <p>A designer replies within two working days.</p>
+          </header>
+          <form class="cf-form" data-validate data-success="Thank you. A designer will be in touch within two working days." aria-label="Contact form" novalidate>
+            <fieldset class="cf-group">
+              <legend>About you</legend>
+              <div class="cf-row">
+                <div class="field">
+                  <label for="c-name">Full name</label>
+                  <input id="c-name" name="name" type="text" autocomplete="name" placeholder="Your name" data-required="Please enter your name." data-min="2">
+                  <small class="field-error" aria-live="polite"></small>
+                </div>
+                <div class="field">
+                  <label for="c-email">Email address</label>
+                  <input id="c-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" data-required="Please enter your email address.">
+                  <small class="field-error" aria-live="polite"></small>
+                </div>
+              </div>
+              <div class="cf-row">
+                <div class="field">
+                  <label for="c-phone">Phone <span class="cf-opt">(optional)</span></label>
+                  <input id="c-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 00000 00000">
+                  <small class="field-error" aria-live="polite"></small>
+                </div>
+                <div class="field">
+                  <label for="c-topic">Topic</label>
+                  <select id="c-topic" name="topic" data-required="Please choose a topic.">
+                    <option value="">Choose a topic</option>
+                    <option>Book a consultation</option>
+                    <option>Bespoke commission</option>
+                    <option>Installation</option>
+                    <option>Restoration</option>
+                    <option>General question</option>
+                  </select>
+                  <small class="field-error" aria-live="polite"></small>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="cf-group">
+              <legend>Your request</legend>
+              <div class="field">
+                <label for="c-message">Message</label>
+                <textarea id="c-message" name="message" maxlength="500" placeholder="Tell us about the room and the light you have in mind." data-required="Please write a short message." data-min="10"></textarea>
+                <div class="cf-meta">
+                  <small class="field-error" aria-live="polite"></small>
+                  <span class="cf-count" data-count aria-hidden="true">0 / 500</span>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="cf-foot">
+              <p class="cf-privacy"><i class="fa-solid fa-lock" aria-hidden="true"></i> We never share your details.</p>
+              <button class="btn btn--dark magnetic cf-submit" type="submit">Send message <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+            </div>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="foot-brand">
+          <a href="index.html" class="logo" aria-label="Aurelle home">
+            <span class="logo-icon"><i class="fa-solid fa-lightbulb"></i></span>
+            <span class="logo-text">Aurelle<small>Lighting &amp; Chandeliers</small></span>
+          </a>
+          <p>Handcrafted lighting for considered interiors, made in small batches.</p>
+          <div class="socials">
+            <a href="404.html" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="404.html" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="404.html" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Shop</h4>
+          <ul>
+            <li><a href="services.html">Chandeliers</a></li>
+            <li><a href="services.html">Pendants</a></li>
+            <li><a href="services.html">Wall &amp; Sconces</a></li>
+            <li><a href="services.html">Table &amp; Floor</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Studio</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Journal</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Contact Us</h4>
+          <ul class="foot-contact">
+            <li><i class="fa-solid fa-phone"></i><span>+91 44 4000 1234</span></li>
+            <li><i class="fa-solid fa-envelope"></i><span>studio@aurelle.example</span></li>
+            <li><i class="fa-solid fa-location-dot"></i><span>742 Evergreen Terrace, Apt 4B<br>Springfield, IL 62704<br>United States</span></li>
+          </ul>
+        </div>
+        <div class="foot-cta">
+          <span class="foot-eyebrow">Let's create something beautiful</span>
+          <h3 class="foot-title">Your light. Our craftsmanship.</h3>
+          <a href="contact.html" class="foot-btn">Start your project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>&copy; 2026 Aurelle Lighting. All rights reserved.</span>
+        <span class="foot-legal"><a href="#">Privacy</a><a href="#">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shop drawer (cart + wishlist) -->
+  <div class="drawer-overlay" id="drawerOverlay" data-close-drawer></div>
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawerTitle">
+    <div class="drawer-head">
+      <h3 id="drawerTitle">Your cart</h3>
+      <button class="drawer-close" type="button" data-close-drawer aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <ul class="drawer-list" id="drawerList"></ul>
+    <div class="drawer-foot">
+      <span class="drawer-total" id="drawerTotal"></span>
+      <button class="btn btn--dark" type="button" data-close-drawer>Continue shopping</button>
+    </div>
+  </aside>
+
+  <button class="back-to-top" id="backTop" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

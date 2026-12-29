@@ -1,0 +1,92 @@
+/* ==========================================================================
+   AURELLE — Right-to-left layout
+   Activated by <html dir="rtl">. style.css already uses logical properties
+   (inset-inline, margin-inline, padding-inline-start), so this file only
+   handles directional icons, origins and the few places that need flipping.
+   ========================================================================== */
+
+[dir="rtl"] body { direction: rtl; }
+[dir="rtl"] .logo-text small { letter-spacing: 0.3em; }
+
+/* Directional icons mirror in RTL */
+[dir="rtl"] .btn i.fa-arrow-right,
+[dir="rtl"] .cat-arrow i,
+[dir="rtl"] .sig-sticky .btn i,
+[dir="rtl"] .hero-actions .btn i { transform: scaleX(-1); display: inline-block; }
+
+/* Transform origins follow the reading direction */
+[dir="rtl"] .main-nav a::after { transform-origin: left center; }
+[dir="rtl"] .main-nav a:hover::after,
+[dir="rtl"] .main-nav a[aria-current="page"]::after { transform-origin: right center; }
+[dir="rtl"] .gr-fill { transform-origin: right center; }
+[dir="rtl"] .cat-row:hover .cat-name { transform: translateX(-18px); }
+[dir="rtl"] .cat-row:hover .cat-arrow { transform: translateX(-6px) scaleX(-1); }
+[dir="rtl"] .post-list a:hover { padding-inline-start: 14px; }
+
+/* Text alignment follows the start edge */
+[dir="rtl"] .hero-copy,
+[dir="rtl"] .campaign-copy,
+[dir="rtl"] .sig-sticky,
+[dir="rtl"] .guide-grid > div,
+[dir="rtl"] .cat-intro,
+[dir="rtl"] .styles-nav,
+[dir="rtl"] .news-inner > div { text-align: start; }
+[dir="rtl"] .field input,
+[dir="rtl"] .field textarea { text-align: start; }
+[dir="rtl"] .bs-specs li,
+[dir="rtl"] .gr-top { direction: rtl; }
+
+/* Gallery scrolls left-to-right in its own track so the pin maths stay stable;
+   captions read right-to-left */
+[dir="rtl"] .hs-track { direction: ltr; }
+[dir="rtl"] .hs-item { direction: rtl; text-align: start; }
+
+/* Scroll cue sits on the opposite edge */
+[dir="rtl"] .scroll-cue { inset-inline-end: auto; inset-inline-start: var(--gutter); }
+
+/* Form status and error messages align to the start edge */
+[dir="rtl"] .field-error { justify-content: flex-start; }
+
+/* Drawer slides in from the left in RTL */
+[dir="rtl"] .drawer { transform: translate3d(-100%, 0, 0); box-shadow: 20px 0 60px rgba(0, 0, 0, 0.12); }
+[dir="rtl"] .drawer.is-open { transform: none; }
+
+/* ---------- Lighting Guide · right-to-left ---------- */
+[dir="rtl"] .lg-stat::before,
+[dir="rtl"] .lg-meter i,
+[dir="rtl"] .lg-dim-rail i { transform-origin: right center; }
+[dir="rtl"] .lg-dim-rail i { transform-origin: bottom center; }
+[dir="rtl"] .lg-q-dot::after { transform-origin: right center; }
+[dir="rtl"] .lg-opt,
+[dir="rtl"] .lg-glass,
+[dir="rtl"] .lg-q-opt,
+[dir="rtl"] .lg-perks li { text-align: right; }
+[dir="rtl"] .lg-layer-panel .lg-chips { justify-content: flex-start; }
+[dir="rtl"] .lg-face { text-align: right; }
+[dir="rtl"] .lg-face--back { text-align: right; }
+[dir="rtl"] .lg-q-opt i, [dir="rtl"] .lg-face-top, [dir="rtl"] .lg-status { direction: rtl; }
+[dir="rtl"] .lg-scale { direction: rtl; }
+[dir="rtl"] .lg-range--light, [dir="rtl"] .lg-range { direction: rtl; }
+[dir="rtl"] .lg-spectrum span { animation-name: lgSweepRtl; }
+@keyframes lgSweepRtl { from { transform: translateX(100%); } to { transform: translateX(-700%); } }
+[dir="rtl"] .lg-dial-read { direction: rtl; }
+[dir="rtl"] .lg-out-row span:first-child { text-align: start; }
+[dir="rtl"] .lg-stat + .lg-stat { border-inline-start: 1px solid var(--line); }
+[dir="rtl"] .lg-stat::before { transform-origin: right center; }
+[dir="rtl"] .lg-finish-name { margin-inline-start: 0; margin-inline-end: 6px; }
+
+/* ---- Flow: RTL ---- */
+[dir="rtl"] .pd-count, [dir="rtl"] .hm-out { direction: ltr; }
+[dir="rtl"] .hm-vdots { margin-inline-start: 12px; }
+[dir="rtl"] .hm-reel-bar i { transform-origin: right; }
+[dir="rtl"] .hm-reel-track { direction: ltr; }
+[dir="rtl"] .hm-reel-track .hm-card { direction: rtl; }
+[dir="rtl"] .hm-cap i.fa-arrow-right { transform: scaleX(-1); }
+[dir="rtl"] .hm-vbtn .fa-chevron-left, [dir="rtl"] .hm-vbtn .fa-chevron-right { transform: scaleX(-1); }
+[dir="rtl"] .hm-quote blockquote, [dir="rtl"] .pd-desc { text-align: start; }
+/* Hero arrow flips in RTL */
+[dir="rtl"] .hl-btn .fa-arrow-right { transform: scaleX(-1); }
+
+/* Contact cards: arrows point the right way in RTL */
+[dir="rtl"] .ct-link i.fa-arrow-right, [dir="rtl"] .ct-book i.fa-arrow-right { transform: scaleX(-1); }
+[dir="rtl"] .ct-bc:hover .ct-link i { transform: translateX(-5px) scaleX(-1); }

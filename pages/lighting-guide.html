@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Aurelle Lighting Guide: layers of light, colour temperature, brightness, hanging and glass, explained with interactive tools.">
+  <title>Lighting Guide | Aurelle</title>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- Page loader -->
+  <div class="loader" aria-hidden="true"><span class="loader-mark">Aurelle</span></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header (identical on every page) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="Aurelle home">
+        <span class="logo-icon"><i class="fa-solid fa-lightbulb"></i></span>
+        <span class="logo-text">Aurelle<small>Lighting &amp; Chandeliers</small></span>
+      </a>
+      <nav class="main-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li class="has-dropdown">
+            <a href="index.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false" >Home <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="index.html">Home One <span class="nav-tag">Classic</span></a></li>
+              <li><a href="home-2.html">Home Two <span class="nav-tag">Studio</span></a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="products.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false" >Products <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i></a>
+            <ul class="dropdown dropdown--split">
+              <li class="dd-all"><a href="products.html">All products</a></li>
+              <li class="dd-col"><span class="dd-head">By room</span>
+                <ul>
+                  <li><a href="products.html?room=living#shop">Living room</a></li>
+                  <li><a href="products.html?room=dining#shop">Dining room</a></li>
+                  <li><a href="products.html?room=bedroom#shop">Bedroom</a></li>
+                  <li><a href="products.html?room=foyer#shop">Foyer</a></li>
+                  <li><a href="products.html?room=stairwell#shop">Stairwell</a></li>
+                </ul>
+              </li>
+              <li class="dd-col"><span class="dd-head">By style</span>
+                <ul>
+                  <li><a href="products.html?style=classic#shop">Classical</a></li>
+                  <li><a href="products.html?style=contemporary#shop">Contemporary</a></li>
+                  <li><a href="products.html?style=organic#shop">Organic</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li><a href="lighting-guide.html" aria-current="page">Lighting Guide</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-shop-mobile"><a href="products.html" class="btn btn--gold">Shop Now</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="icon-btn icon-badge" type="button" data-open-drawer="wish" aria-label="Open wishlist"><i class="fa-regular fa-heart"></i><span class="badge" data-badge="wish" data-zero="true">0</span></button>
+        <button class="icon-btn icon-badge" type="button" data-open-drawer="cart" aria-label="Open cart"><i class="fa-solid fa-bag-shopping"></i><span class="badge" data-badge="cart" data-zero="true">0</span></button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn dir-toggle" id="dirToggle" type="button" aria-label="Switch to right-to-left layout" aria-pressed="false">RTL</button>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+        <a href="products.html" class="btn btn--gold nav-shop">Shop Now</a>
+      </div>
+    </div>
+  </header>
+
+<main class="lg-page">
+
+    <!-- 1 · HERO — the room is dark until you read the light -->
+    <section class="hero lg-hero" data-hero id="top">
+      <div class="hero-media lg-hero-media">
+        <video class="lg-hero-video" autoplay muted loop playsinline preload="auto" poster="../assets/images/lighting-guide-hero-poster.jpg" aria-hidden="true" tabindex="-1">
+          <source src="../assets/images/lighting-guide-hero.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="lg-spot" aria-hidden="true"></div>
+      <div class="container lg-hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow hero-fade">The Lighting Guide &middot; Field notes 2026</span>
+          <h1 class="display" data-split>Read the light before you buy it</h1>
+          <p class="lead hero-fade">A practical, illustrated guide to layering, colour temperature, brightness and hanging, written by the people who blow the glass.</p>
+          <div class="hero-actions hero-fade">
+            <a href="#glass" class="btn btn--ghost">Start reading <i class="fa-solid fa-arrow-down"></i></a>
+            <a href="#find" class="btn btn--gold">Find your light <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="lg-dial" aria-hidden="true">
+          <div class="lg-dial-core"></div>
+          <div class="lg-dial-orbit"></div>
+          <div class="lg-dial-read"><strong data-lg-dial>2700</strong><span>Kelvin</span></div>
+        </div>
+      </div>
+      <div class="lg-spectrum" aria-hidden="true"><span></span></div>
+      <span class="scroll-cue" aria-hidden="true">Scroll</span>
+    </section>
+
+    <!-- 7 · GLASS & FINISH — the lamp changes as you choose -->
+    <section class="section bg-ivory" id="glass">
+      <div class="container">
+        <div class="lg-head">
+          <div>
+            <span class="lg-section-no" data-reveal>Glass &amp; finish</span>
+            <h2 class="h2" data-split>Choose the glass that softens your light.</h2>
+          </div>
+          <p class="lead" data-reveal>The same bulb looks different through each glass. Pick a glass and a finish to see how the light changes.</p>
+        </div>
+        <div class="lg-mat">
+          <div>
+            <div class="lg-lamp-stage" data-lg-lamp data-aos="fade-up" data-aos-duration="1000">
+
+              <img class="lg-glass-img is-on" data-glass-img="Hand-blown opal" src="../assets/images/glass-opal.webp" alt="Hand-blown opal pendant">
+              <img class="lg-glass-img" data-glass-img="Clear crystal" src="../assets/images/glass-crystal.webp" alt="Clear crystal pendant" loading="lazy">
+              <img class="lg-glass-img" data-glass-img="Smoked amber" src="../assets/images/glass-smoked.webp" alt="Smoked amber pendant" loading="lazy">
+              <img class="lg-glass-img" data-glass-img="Seeded glass" src="../assets/images/glass-seeded.webp" alt="Seeded glass pendant" loading="lazy">
+            </div>
+          </div>
+          <div>
+            <div class="lg-glass-list" role="group" aria-label="Glass type">
+              <button class="lg-glass" type="button" aria-pressed="true" data-glass data-name="Hand-blown opal" data-c1="#FFF8EC" data-c2="#E8D6B6" data-text="Milky and even. It softens glare and gives a warm, diffuse glow." data-best="Dining tables, kitchen islands">
+                <span class="lg-swatch" style="--c1:#FFF8EC; --c2:#E8D6B6"></span><h3>Hand-blown opal</h3><small>Soft &amp; diffuse</small>
+              </button>
+              <button class="lg-glass" type="button" aria-pressed="false" data-glass data-name="Clear crystal" data-c1="#FFFFFF" data-c2="#CFDCE6" data-text="Sparkling and bright. It throws light outward in tiny refracted points." data-best="Foyers, double-height halls">
+                <span class="lg-swatch" style="--c1:#FFFFFF; --c2:#CFDCE6"></span><h3>Clear crystal</h3><small>Bright &amp; sparkling</small>
+              </button>
+              <button class="lg-glass" type="button" aria-pressed="false" data-glass data-name="Smoked amber" data-c1="#F2B45D" data-c2="#8A5523" data-text="A deep honey tone. Warm, moody and quietly theatrical." data-best="Living rooms, lounges">
+                <span class="lg-swatch" style="--c1:#F2B45D; --c2:#8A5523"></span><h3>Smoked amber</h3><small>Warm &amp; moody</small>
+              </button>
+              <button class="lg-glass" type="button" aria-pressed="false" data-glass data-name="Seeded glass" data-c1="#F6EFE2" data-c2="#B9A88C" data-text="Tiny air bubbles catch the light. A handmade texture with an antique feel." data-best="Classic dining rooms, bistros">
+                <span class="lg-swatch" style="--c1:#F6EFE2; --c2:#B9A88C"></span><h3>Seeded glass</h3><small>Handmade &amp; textured</small>
+              </button>
+            </div>
+            <div class="lg-mat-panel" aria-live="polite">
+              <h3 data-lg-glass-name>Hand-blown opal</h3>
+              <p data-lg-glass-text>Milky and even. It softens glare and gives a warm, diffuse glow.</p>
+              <p style="margin-top: 12px; font-size: 0.85rem; color: var(--gold);">Best for: <span data-lg-glass-best>Dining tables, kitchen islands</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 · INTRO — four numbers worth knowing -->
+    <section class="section bg-ivory lg-intro" id="intro">
+      <div class="container">
+        <div class="lg-head">
+          <div>
+            <span class="eyebrow" data-reveal>Before you begin</span>
+            <h2 class="h2" data-split>Good light is layered, measured and tuned.</h2>
+          </div>
+          <p class="lead" data-reveal>Most rooms feel flat because they rely on one ceiling fitting. These four numbers are the starting point for a room that feels finished.</p>
+        </div>
+        <div class="lg-stats">
+          <div class="lg-stat" data-aos="fade-up" data-aos-delay="0">
+            <span class="lg-stat-num"><b data-lg-count data-to="3">3</b></span>
+            <h3>Layers of light</h3>
+            <p>Ambient, task and accent working together. One fitting is never enough.</p>
+          </div>
+          <div class="lg-stat" data-aos="fade-up" data-aos-delay="100">
+            <span class="lg-stat-num"><b data-lg-count data-to="2700">2700</b><small>K</small></span>
+            <h3>Warm white</h3>
+            <p>The most-loved colour temperature for living rooms, dining rooms and bedrooms.</p>
+          </div>
+          <div class="lg-stat" data-aos="fade-up" data-aos-delay="200">
+            <span class="lg-stat-num"><b data-lg-count data-to="90">90</b><small>+ CRI</small></span>
+            <h3>True colour</h3>
+            <p>A colour rendering index above 90 keeps skin tones, fabrics and wood honest.</p>
+          </div>
+          <div class="lg-stat" data-aos="fade-up" data-aos-delay="300">
+            <span class="lg-stat-num"><b data-lg-count data-to="48">48</b><small>hrs</small></span>
+            <h3>Test-burn</h3>
+            <p>Every Aurelle fixture is lit for two days in our atelier before it leaves the door.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · KELVIN — drag to feel the colour temperature -->
+    <section class="section lg-dark lg-kelvin" id="kelvin">
+      <div class="container">
+        <div class="lg-head">
+          <div>
+            <span class="lg-section-no" data-reveal>Colour temperature</span>
+            <h2 class="h2" data-split>Kelvin sets the mood. Drag to feel it.</h2>
+          </div>
+          <p class="lead" data-reveal>Lower numbers glow amber and intimate. Higher numbers turn cool and bright. The room below changes as you move the slider.</p>
+        </div>
+        <div class="lg-kelvin-grid">
+          <div class="lg-room-wrap" data-aos="fade-right" data-aos-duration="1000">
+            <svg class="lg-room" data-lg-room viewBox="0 0 600 450" role="img" aria-label="A living room whose light colour changes with the Kelvin slider">
+              <rect class="lg-wall" width="600" height="330"/>
+              <rect class="lg-floor" y="330" width="600" height="120"/>
+              <rect x="60" y="70" width="130" height="170" fill="#2A2F38" opacity=".55"/>
+              <rect x="380" y="70" width="120" height="90" fill="#3A3129" opacity=".5"/>
+              <ellipse class="lg-spill" cx="470" cy="220" rx="260" ry="200" style="opacity: 0.2"/>
+              <ellipse class="lg-spill" cx="300" cy="380" rx="300" ry="50"/>
+              <path d="M140 300 Q140 250 200 250 H420 Q480 250 480 300 V340 H140 Z" fill="#3B2F24"/>
+              <line x1="520" y1="330" x2="520" y2="130" stroke="#2A211A" stroke-width="5"/>
+              <path class="lg-glow" d="M490 130 H550 L540 80 H500 Z"/>
+              <ellipse class="lg-glow" cx="520" cy="110" rx="60" ry="26" opacity=".55"/>
+              <rect x="80" y="282" width="60" height="10" fill="#2A211A"/>
+              <path class="lg-glow" d="M92 282 L100 236 H124 L132 282 Z"/>
+            </svg>
+          </div>
+          <div data-aos="fade-left" data-aos-duration="1000">
+            <div class="lg-kval"><output data-lg-kval for="lgKelvin">2700</output><small>K</small></div>
+            <h3 class="lg-k-name" data-lg-kname>Warm white</h3>
+            <p class="lg-k-desc" data-lg-kdesc>The classic living-room glow: golden, cosy, and kind to wood, brass and skin.</p>
+            <input class="lg-range" id="lgKelvin" type="range" min="1800" max="6500" step="100" value="2700" aria-label="Colour temperature in Kelvin" aria-valuemin="1800" aria-valuemax="6500">
+            <div class="lg-scale" aria-hidden="true"><span>1800 Candle</span><span>2700 Warm</span><span>3500 Soft</span><span>4500 Neutral</span><span>6500 Day</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · LUMENS — a planning calculator -->
+    <section class="section bg-ivory" id="lumens">
+      <div class="container">
+        <div class="lg-head">
+          <div>
+            <span class="lg-section-no" data-reveal>Brightness</span>
+            <h2 class="h2" data-split>How much light does a room need?</h2>
+          </div>
+          <p class="lead" data-reveal>Lux is the light that lands on a surface. Lumens are the light a fixture gives out. Pick a room and its size for a planning estimate.</p>
+        </div>
+        <div class="lg-calc" data-aos="fade-up" data-aos-duration="1000">
+          <div class="lg-calc-in">
+            <h3>Plan your room</h3>
+            <div class="lg-opts" role="radiogroup" aria-label="Room type">
+              <button class="lg-opt" type="button" role="radio" data-lg-room-opt="living" aria-checked="true" tabindex="0"><span>Living room</span><small>150 lux target</small></button>
+              <button class="lg-opt" type="button" role="radio" data-lg-room-opt="dining" aria-checked="false" tabindex="-1"><span>Dining room</span><small>200 lux target</small></button>
+              <button class="lg-opt" type="button" role="radio" data-lg-room-opt="kitchen" aria-checked="false" tabindex="-1"><span>Kitchen</span><small>300 lux target</small></button>
+              <button class="lg-opt" type="button" role="radio" data-lg-room-opt="bedroom" aria-checked="false" tabindex="-1"><span>Bedroom</span><small>100 lux target</small></button>
+              <button class="lg-opt" type="button" role="radio" data-lg-room-opt="bath" aria-checked="false" tabindex="-1"><span>Bathroom</span><small>300 lux target</small></button>
+              <button class="lg-opt" type="button" role="radio" data-lg-room-opt="office" aria-checked="false" tabindex="-1"><span>Home office</span><small>400 lux target</small></button>
+            </div>
+            <div class="lg-slider-label"><span>Floor area</span><output><span data-lg-areaout>20</span> m&sup2;</output></div>
+            <input class="lg-range lg-range--light" id="lgArea" type="range" min="8" max="80" step="1" value="20" aria-label="Room floor area in square metres">
+          </div>
+          <div class="lg-calc-out">
+            <div>
+              <span class="eyebrow">Estimated output</span>
+              <div class="lg-big"><span data-lg-lumens>0</span><small>lumens</small></div>
+            </div>
+            <div class="lg-meter" aria-hidden="true"><i data-lg-meter></i></div>
+            <div>
+              <div class="lg-out-row"><span>Room</span><span data-lg-roomlabel>Living room</span></div>
+              <div class="lg-out-row"><span>Target light level</span><span><span data-lg-lux>150</span> lux</span></div>
+              <div class="lg-out-row"><span>Bulbs at 800 lm each</span><span data-lg-bulbs>7</span></div>
+              <p class="lg-note">A planning estimate. Your designer will confirm the final layout on site.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · HANGING — live scale and height diagram -->
+    <section class="section bg-white" id="hanging">
+      <div class="lg-hang-bg" aria-hidden="true"><img src="../assets/images/hanging-living-room.webp" alt="" loading="lazy"><span class="lg-hang-sun"></span></div>
+      <div class="container">
+        <div class="lg-head">
+          <div>
+            <span class="lg-section-no" data-reveal>Scale &amp; hanging</span>
+            <h2 class="h2" data-split>Get the size and height right first time.</h2>
+          </div>
+          <p class="lead" data-reveal>A common guide: a dining fixture is about two-thirds the table length, and its base sits 76 to 91 cm (30 to 36 in) above the table.</p>
+        </div>
+        <div class="lg-hang">
+          <div class="lg-hang-stage" data-aos="fade-up" data-aos-duration="1000">
+            <svg class="lg-hang-svg" data-lg-hang viewBox="0 0 600 440" role="img" aria-label="Diagram of a pendant above a dining table, with live dimensions">
+              <defs>
+                <linearGradient id="lgPool" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD9A0" stop-opacity=".6"/><stop offset="1" stop-color="#FFD9A0" stop-opacity="0"/></linearGradient>
+              </defs>
+              <line x1="0" y1="24" x2="600" y2="24" stroke="#B99A70" stroke-opacity=".6"/>
+              <line x1="0" y1="416" x2="600" y2="416" stroke="#B99A70" stroke-opacity=".8"/>
+              <rect data-h="band" x="0" y="0" width="600" height="20" fill="#5E8260" fill-opacity=".16"/>
+              <polygon data-h="pool" points="0,0 0,0 0,0 0,0" fill="url(#lgPool)"/>
+              <line data-h="cord" x1="300" y1="24" x2="300" y2="100" stroke="#39332D" stroke-width="1.5"/>
+              <rect data-h="fixture" x="200" y="100" width="200" height="20" rx="10" fill="#B99A70"/>
+              <rect data-h="table" x="150" y="300" width="300" height="14" rx="3" fill="#6B5B48"/>
+              <line data-h="dimHang" x1="0" y1="0" x2="0" y2="0" stroke="#39332D" stroke-width="1"/>
+              <text data-h="dimHangT" x="0" y="0" style="font-family: var(--sans); font-size: 14px; fill: #39332D;"></text>
+              <line data-h="dimLen" x1="0" y1="0" x2="0" y2="0" stroke="#39332D" stroke-width="1"/>
+              <text data-h="dimLenT" x="0" y="0" text-anchor="middle" style="font-family: var(--sans); font-size: 14px; fill: #39332D;"></text>
+              <text x="14" y="18" style="font-family: var(--sans); font-size: 12px; letter-spacing: 2px; fill: #39332D; opacity: .7;">CEILING</text>
+              <text x="14" y="436" style="font-family: var(--sans); font-size: 12px; letter-spacing: 2px; fill: #39332D; opacity: .7;">FLOOR</text>
+            </svg>
+          </div>
+          <div class="lg-ctrl" data-aos="fade-left" data-aos-duration="1000">
+            <div class="lg-ctrl-row">
+              <label for="lgTable">Table length <output><span data-lg-len>180</span> cm</output></label>
+              <input class="lg-range lg-range--light" id="lgTable" type="range" min="120" max="260" step="5" value="180" aria-label="Table length in centimetres">
+            </div>
+            <div class="lg-ctrl-row">
+              <label for="lgHang">Height above table <output><span data-lg-hangout>84</span> cm</output></label>
+              <input class="lg-range lg-range--light" id="lgHang" type="range" min="60" max="120" step="1" value="84" aria-label="Height of fixture base above the table in centimetres">
+            </div>
+            <dl class="lg-readout">
+              <div><dt>Fixture width (about two-thirds)</dt><dd data-lg-w>≈ 120 cm</dd></div>
+              <div><dt>Fixture base from floor</dt><dd><span data-lg-fromfloor>159 cm</span></dd></div>
+            </dl>
+            <div class="lg-status is-ideal" data-lg-status role="status">
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+              <p data-lg-status-text>Ideal. 76–91 cm (30–36 in) above the table keeps the light on the surface and sightlines clear.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 · FINDER — a three-question quiz -->
+    <section class="section lg-find" id="find">
+      <div class="container">
+        <div class="lg-head">
+          <div>
+            <span class="lg-section-no" data-reveal>Find your light</span>
+            <h2 class="h2" data-split>Answer three questions. We suggest a piece.</h2>
+          </div>
+          <p class="lead" data-reveal>A quick guide to a starting point. Our designers will refine it with you during a consultation.</p>
+        </div>
+        <div class="lg-quiz" data-quiz data-aos="fade-up" data-aos-duration="1000">
+          <div class="lg-q-steps" aria-hidden="true">
+            <span class="lg-q-dot" data-q-dot></span><span class="lg-q-dot" data-q-dot></span><span class="lg-q-dot" data-q-dot></span>
+          </div>
+
+          <div class="lg-q-panel" data-q-panel>
+            <h3>Which room are we lighting?</h3>
+            <div class="lg-q-opts">
+              <button class="lg-q-opt" type="button" data-q-opt data-q="room" data-v="dining" data-label="Dining room" aria-pressed="false"><i class="fa-solid fa-utensils"></i><span>Dining room</span></button>
+              <button class="lg-q-opt" type="button" data-q-opt data-q="room" data-v="living" data-label="Living room" aria-pressed="false"><i class="fa-solid fa-couch"></i><span>Living room</span></button>
+              <button class="lg-q-opt" type="button" data-q-opt data-q="room" data-v="bedroom" data-label="Bedroom" aria-pressed="false"><i class="fa-solid fa-bed"></i><span>Bedroom</span></button>
+              <button class="lg-q-opt" type="button" data-q-opt data-q="room" data-v="entry" data-label="Entrance" aria-pressed="false"><i class="fa-solid fa-door-open"></i><span>Entrance &amp; stair</span></button>
+            </div>
+          </div>
+
+          <div class="lg-q-panel" data-q-panel>
+            <h3>What mood are you after?</h3>
+            <div class="lg-q-opts">
+              <button class="lg-q-opt" type="button" data-q-opt data-q="mood" data-v="calm" data-label="Calm" aria-pressed="false"><i class="fa-solid fa-moon"></i><span>Calm &amp; soft</span></button>
+              <button class="lg-q-opt" type="button" data-q-opt data-q="mood" data-v="bright" data-label="Bright" aria-pressed="false"><i class="fa-solid fa-sun"></i><span>Bright &amp; clear</span></button>
+              <button class="lg-q-opt" type="button" data-q-opt data-q="mood" data-v="dramatic" data-label="Dramatic" aria-pressed="false"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Dramatic &amp; grand</span></button>
+            </div>
+          </div>
+
+          <div class="lg-q-panel" data-q-panel>
+            <h3>Choose a finish.</h3>
+            <div class="lg-q-opts">
+              <button class="lg-q-opt" type="button" data-q-opt data-q="finish" data-v="brass" data-label="Brushed brass" aria-pressed="false"><i class="fa-solid fa-circle" style="color:#B99A70"></i><span>Brushed brass</span></button>
+              <button class="lg-q-opt" type="button" data-q-opt data-q="finish" data-v="champagne" data-label="Champagne gold" aria-pressed="false"><i class="fa-solid fa-circle" style="color:#E9D7B5"></i><span>Champagne gold</span></button>
+              <button class="lg-q-opt" type="button" data-q-opt data-q="finish" data-v="espresso" data-label="Espresso matte" aria-pressed="false"><i class="fa-solid fa-circle" style="color:#39332D"></i><span>Espresso matte</span></button>
+              <button class="lg-q-opt" type="button" data-q-opt data-q="finish" data-v="patina" data-label="Verdigris patina" aria-pressed="false"><i class="fa-solid fa-circle" style="color:#7F9A86"></i><span>Verdigris patina</span></button>
+            </div>
+          </div>
+
+          <div class="lg-q-panel" data-q-panel>
+            <div class="lg-result">
+              <div class="lg-result-art" aria-hidden="true"><img data-r-img class="lg-result-img" src="../assets/images/living-room-lamp.webp" alt="" loading="lazy"></div>
+              <div>
+                <span class="eyebrow">Our suggestion</span>
+                <h3 data-r-name>Halo Arc Floor Lamp</h3>
+                <p class="lead" data-r-desc style="margin-bottom: 0;">An arched brass stem that reaches over the sofa with a softened glow.</p>
+                <div class="lg-result-meta">
+                  <span>Room: <b data-r-room>Living room</b></span>
+                  <span>Mood: <b data-r-mood>Calm</b></span>
+                  <span>Finish: <b data-r-finish>Brushed brass</b></span>
+                  <span>From <b data-r-price>€ 720</b></span>
+                </div>
+                <div class="lg-result-actions">
+                  <a href="products.html#shop" class="btn btn--dark magnetic">See in the shop <i class="fa-solid fa-arrow-right"></i></a>
+                  <a href="contact.html" class="btn btn--dark">Book a designer</a>
+                </div>
+                <button class="lg-restart" type="button" data-q-restart>Start again</button>
+              </div>
+            </div>
+          </div>
+
+          <button class="lg-q-back" type="button" data-q-back disabled><i class="fa-solid fa-arrow-left"></i> Back</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 · DIMMER — pinned; scroll switches the room on, one light at a time -->
+    <section class="lg-dimmer" id="dimmer" aria-label="Scroll to switch the room on">
+      <div class="lg-dimmer-in container">
+        <div>
+          <span class="lg-section-no" data-reveal style="color: #D2B48A">Layering in sequence</span>
+          <h2 class="h2" data-split>Scroll to switch the room on.</h2>
+          <p class="lead" data-reveal>Lighting is a sequence, not a switch. Each light adds a layer, and the room comes alive as you read down the page.</p>
+          <ol class="lg-dim-steps" style="list-style: none; padding: 0; margin-top: 36px;">
+            <li class="lg-dim-step" data-dim-step><b>01</b><span>Entry sconce<small>A welcome before the room opens.</small></span></li>
+            <li class="lg-dim-step" data-dim-step><b>02</b><span>Dining pendant<small>The ambient layer takes over.</small></span></li>
+            <li class="lg-dim-step" data-dim-step><b>03</b><span>Bedside sconces<small>Soft task light either side of the bed.</small></span></li>
+            <li class="lg-dim-step" data-dim-step><b>04</b><span>Reading lamp<small>Focused light for the corner you love.</small></span></li>
+          </ol>
+          <div class="lg-dim-meter">
+            <div class="lg-dim-rail" aria-hidden="true"><i></i></div>
+            <div><output data-lg-pct>0</output><small>% light level</small></div>
+          </div>
+        </div>
+        <div class="lg-room-stage" aria-hidden="true">
+          <svg viewBox="0 0 640 460">
+            <defs>
+              <radialGradient id="lgG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE3A8" stop-opacity="1"/><stop offset=".4" stop-color="#FFC978" stop-opacity=".5"/><stop offset="1" stop-color="#FFC978" stop-opacity="0"/></radialGradient>
+              <linearGradient id="lgWallD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B3129"/><stop offset="1" stop-color="#2A231C"/></linearGradient>
+            </defs>
+            <rect width="640" height="460" fill="url(#lgWallD)"/>
+            <rect y="352" width="640" height="108" fill="#1F1A15"/>
+            <rect x="56" y="70" width="130" height="180" fill="#1A2530"/>
+            <line x1="121" y1="70" x2="121" y2="250" stroke="#2A231C" stroke-width="4"/>
+            <line x1="56" y1="160" x2="186" y2="160" stroke="#2A231C" stroke-width="4"/>
+            <ellipse cx="320" cy="400" rx="230" ry="36" fill="#2E251E"/>
+            <g class="lg-fix">
+              <rect x="18" y="236" width="10" height="36" rx="2" fill="#E9D7B5"/>
+              <line x1="320" y1="0" x2="320" y2="120" stroke="#B99A70" stroke-width="2"/>
+              <path d="M270 120 H370 L340 180 H300 Z" fill="#E9D7B5"/>
+              <rect x="200" y="236" width="20" height="36" rx="2" fill="#E9D7B5"/>
+              <rect x="440" y="236" width="20" height="36" rx="2" fill="#E9D7B5"/>
+              <line x1="575" y1="352" x2="575" y2="200" stroke="#B99A70" stroke-width="4"/>
+              <path d="M545 200 H605 L595 150 H555 Z" fill="#E9D7B5"/>
+            </g>
+            <rect width="640" height="460" fill="#0B0908" style="opacity: calc((1 - var(--p)) * 0.92);"/>
+            <circle cx="25" cy="254" r="110" fill="url(#lgG)" style="opacity: clamp(0, calc((var(--p) - 0.03) * 9), 1); mix-blend-mode: screen;"/>
+            <circle cx="320" cy="200" r="260" fill="url(#lgG)" style="opacity: clamp(0, calc((var(--p) - 0.26) * 7), 1); mix-blend-mode: screen;"/>
+            <circle cx="210" cy="250" r="110" fill="url(#lgG)" style="opacity: clamp(0, calc((var(--p) - 0.5) * 9), 1); mix-blend-mode: screen;"/>
+            <circle cx="450" cy="250" r="110" fill="url(#lgG)" style="opacity: clamp(0, calc((var(--p) - 0.5) * 9), 1); mix-blend-mode: screen;"/>
+            <circle cx="575" cy="170" r="150" fill="url(#lgG)" style="opacity: clamp(0, calc((var(--p) - 0.76) * 9), 1); mix-blend-mode: screen;"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 · TERMS — flip cards -->
+    <section class="section bg-ivory" id="terms">
+      <div class="container">
+        <div class="lg-head">
+          <div>
+            <span class="lg-section-no" data-reveal>Terms, decoded</span>
+            <h2 class="h2" data-split>Six words on every box, explained.</h2>
+          </div>
+          <p class="lead" data-reveal>Hover a card on a larger screen, or tap it on a phone, to turn it over and read what the word means for your room.</p>
+        </div>
+        <div class="lg-terms">
+          <article class="lg-flip" tabindex="0" aria-pressed="false" data-aos="fade-up" data-aos-delay="0">
+            <div class="lg-flip-in">
+              <div class="lg-face lg-face--front has-photo"><img class="lg-face-photo" src="../assets/images/terms-lumen.webp" alt="Lumen" loading="lazy"><div class="lg-face-top"><i class="fa-solid fa-lightbulb"></i><span>01</span></div><div><h3>Lumen</h3><p class="lg-face-hint">Tap to read</p></div></div>
+              <div class="lg-face lg-face--back"><div class="lg-face-top"><i class="fa-solid fa-lightbulb"></i><span>01</span></div><div><h3>Lumen</h3><p>How much light a source gives out. More lumens means brighter, not warmer.</p></div></div>
+            </div>
+          </article>
+          <article class="lg-flip" tabindex="0" aria-pressed="false" data-aos="fade-up" data-aos-delay="80">
+            <div class="lg-flip-in">
+              <div class="lg-face lg-face--front has-photo"><img class="lg-face-photo" src="../assets/images/terms-kelvin.webp" alt="Kelvin" loading="lazy"><div class="lg-face-top"><i class="fa-solid fa-temperature-half"></i><span>02</span></div><div><h3>Kelvin</h3><p class="lg-face-hint">Tap to read</p></div></div>
+              <div class="lg-face lg-face--back"><div class="lg-face-top"><i class="fa-solid fa-temperature-half"></i><span>02</span></div><div><h3>Kelvin</h3><p>Colour temperature. Lower numbers are amber and intimate, higher numbers are cool white.</p></div></div>
+            </div>
+          </article>
+          <article class="lg-flip" tabindex="0" aria-pressed="false" data-aos="fade-up" data-aos-delay="160">
+            <div class="lg-flip-in">
+              <div class="lg-face lg-face--front has-photo"><img class="lg-face-photo" src="../assets/images/terms-cri.webp" alt="CRI" loading="lazy"><div class="lg-face-top"><i class="fa-solid fa-palette"></i><span>03</span></div><div><h3>CRI</h3><p class="lg-face-hint">Tap to read</p></div></div>
+              <div class="lg-face lg-face--back"><div class="lg-face-top"><i class="fa-solid fa-palette"></i><span>03</span></div><div><h3>CRI</h3><p>Colour rendering index, out of 100. Above 90, skin tones, fabrics and wood look true to life.</p></div></div>
+            </div>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 · CONSULTATION — the closing call to action -->
+    <section class="section bg-white" id="consult">
+      <div class="container lg-consult">
+        <div>
+          <span class="lg-section-no" data-reveal>Book a consultation</span>
+          <h2 class="h2" data-split>Let a designer light your room.</h2>
+          <p class="lead" data-reveal>Send us a few details and a designer will reply within two working days, with a layout and a short list of pieces.</p>
+          <ul class="lg-perks">
+            <li data-aos="fade-up" data-aos-delay="0"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i><div><h3>Measured on site</h3><p>We visit, measure and check ceiling heights before we suggest a single fitting.</p></div></li>
+            <li data-aos="fade-up" data-aos-delay="100"><i class="fa-solid fa-house-chimney-window" aria-hidden="true"></i><div><h3>Lit in your daylight</h3><p>We review the room in morning and evening light, with real colour samples.</p></div></li>
+            <li data-aos="fade-up" data-aos-delay="200"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i><div><h3>Made to order</h3><p>Commissions are hand-finished in our atelier, with a test-burn before delivery.</p></div></li>
+          </ul>
+        </div>
+        <div class="lg-form-card" data-aos="fade-left" data-aos-duration="1000">
+          <span class="lg-form-eyebrow">Consultation request</span>
+          <h3>Tell us about your room</h3>
+          <p class="lg-form-intro">A few details are enough. We will reply with a layout and a short list of pieces.</p>
+          <form class="lg-form" data-validate data-success="Thank you. A designer will reply within two working days." aria-label="Lighting consultation form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="lg-name">Full name</label>
+                <input id="lg-name" name="name" type="text" autocomplete="name" placeholder="Your name" data-required="Please enter your name." data-min="2">
+                <small class="field-error" aria-live="polite"></small>
+              </div>
+              <div class="field">
+                <label for="lg-email">Email address</label>
+                <input id="lg-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" data-required="Please enter your email address.">
+                <small class="field-error" aria-live="polite"></small>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="lg-room">Room to light</label>
+                <select id="lg-room" name="room" data-required="Please choose a room.">
+                  <option value="">Choose a room</option>
+                  <option>Living room</option>
+                  <option>Dining room</option>
+                  <option>Bedroom</option>
+                  <option>Entrance &amp; stair</option>
+                  <option>Other</option>
+                </select>
+                <small class="field-error" aria-live="polite"></small>
+              </div>
+              <div class="field">
+                <label for="lg-size">Approx. floor area (m²)</label>
+                <input id="lg-size" name="size" type="text" inputmode="decimal" placeholder="For example, 24" data-min="1" data-numeric="Please enter the floor area as a number, such as 24.">
+                <small class="field-error" aria-live="polite"></small>
+              </div>
+            </div>
+            <div class="form-row" style="grid-template-columns: minmax(0, 1fr);">
+              <div class="field">
+                <label for="lg-msg">What would you like to achieve?</label>
+                <textarea id="lg-msg" name="message" placeholder="A few words about the room, the mood and the time of day you use it most." data-required="Please tell us a little about your room."></textarea>
+                <small class="field-error" aria-live="polite"></small>
+              </div>
+            </div>
+            <button class="btn btn--dark magnetic" type="submit">Request my consultation <i class="fa-solid fa-arrow-right"></i></button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="foot-brand">
+          <a href="index.html" class="logo" aria-label="Aurelle home">
+            <span class="logo-icon"><i class="fa-solid fa-lightbulb"></i></span>
+            <span class="logo-text">Aurelle<small>Lighting &amp; Chandeliers</small></span>
+          </a>
+          <p>Handcrafted lighting for considered interiors, made in small batches.</p>
+          <div class="socials">
+            <a href="404.html" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="404.html" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="404.html" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Shop</h4>
+          <ul>
+            <li><a href="services.html">Chandeliers</a></li>
+            <li><a href="services.html">Pendants</a></li>
+            <li><a href="services.html">Wall &amp; Sconces</a></li>
+            <li><a href="services.html">Table &amp; Floor</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Studio</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Journal</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Contact Us</h4>
+          <ul class="foot-contact">
+            <li><i class="fa-solid fa-phone"></i><span>+91 44 4000 1234</span></li>
+            <li><i class="fa-solid fa-envelope"></i><span>studio@aurelle.example</span></li>
+            <li><i class="fa-solid fa-location-dot"></i><span>742 Evergreen Terrace, Apt 4B<br>Springfield, IL 62704<br>United States</span></li>
+          </ul>
+        </div>
+        <div class="foot-cta">
+          <span class="foot-eyebrow">Let's create something beautiful</span>
+          <h3 class="foot-title">Your light. Our craftsmanship.</h3>
+          <a href="contact.html" class="foot-btn">Start your project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>&copy; 2026 Aurelle Lighting. All rights reserved.</span>
+        <span class="foot-legal"><a href="#">Privacy</a><a href="#">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top (appears after the hero) -->
+  <!-- Shop drawer (cart + wishlist) -->
+  <div class="drawer-overlay" id="drawerOverlay" data-close-drawer></div>
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawerTitle">
+    <div class="drawer-head">
+      <h3 id="drawerTitle">Your cart</h3>
+      <button class="drawer-close" type="button" data-close-drawer aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <ul class="drawer-list" id="drawerList"></ul>
+    <div class="drawer-foot">
+      <span class="drawer-total" id="drawerTotal"></span>
+      <button class="btn btn--dark" type="button" data-close-drawer>Continue shopping</button>
+    </div>
+  </aside>
+
+  <button class="back-to-top" id="backTop" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- Scripts: GSAP + ScrollTrigger → AOS → Lenis → main.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

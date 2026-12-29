@@ -1,0 +1,218 @@
+/* ==========================================================================
+   AURELLE — Dark mode
+   Activated by <html data-theme="dark">. Every text colour is remapped
+   through the tokens in style.css so all copy stays readable.
+   ========================================================================== */
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #1E1A16;
+  --ink: #F8F5EF;
+  --muted: rgba(248, 245, 239, 0.76);
+  --line: rgba(248, 245, 239, 0.16);
+  --header-bg: rgba(30, 26, 22, 0.94);
+  --gold-text: #B99A70;
+}
+
+[data-theme="dark"] body { background: var(--paper); color: var(--ink); }
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4 { color: var(--ink); }
+[data-theme="dark"] .eyebrow { color: #D2B48A; }
+[data-theme="dark"] .lead,
+[data-theme="dark"] .muted { color: var(--muted); }
+
+/* Sections that use light surfaces get a deeper tone */
+[data-theme="dark"] .signature,
+[data-theme="dark"] .guide,
+[data-theme="dark"] .page-cta { background: #2A241E; }
+[data-theme="dark"] .styles,
+[data-theme="dark"] .categories,
+[data-theme="dark"] .bestsellers,
+[data-theme="dark"] .brand { background: var(--paper); }
+[data-theme="dark"] .gallery,
+[data-theme="dark"] .newsletter { background: #120F0C; }
+
+/* Header */
+[data-theme="dark"] .site-header { color: var(--ivory); }
+[data-theme="dark"] .site-header.scrolled { color: var(--ivory); }
+[data-theme="dark"] .site-header.nav-open,
+[data-theme="dark"] .site-header.nav-open .logo { color: var(--ink); }
+[data-theme="dark"] .main-nav { background: #1E1A16; color: var(--ivory); }
+[data-theme="dark"] .main-nav a { color: var(--ivory); }
+[data-theme="dark"] .icon-btn { border-color: rgba(248, 245, 239, 0.6); }
+
+/* Category + style + stats */
+[data-theme="dark"] .cat-name,
+[data-theme="dark"] .sig-card figcaption,
+[data-theme="dark"] .gr-room,
+[data-theme="dark"] .gr-val,
+[data-theme="dark"] .stat strong,
+[data-theme="dark"] .bs-name,
+[data-theme="dark"] .marquee-track span { color: var(--ivory); }
+[data-theme="dark"] .cat-num,
+[data-theme="dark"] .bs-price,
+[data-theme="dark"] .num-row .n,
+[data-theme="dark"] .post-list .date,
+[data-theme="dark"] .contact-info dt,
+[data-theme="dark"] .stat span:last-child { color: #D2B48A; }
+[data-theme="dark"] .style-btn { color: rgba(248, 245, 239, 0.6); }
+[data-theme="dark"] .style-btn:hover,
+[data-theme="dark"] .style-btn.is-active { color: var(--ivory); }
+[data-theme="dark"] .style-tags li { border-color: var(--line); color: var(--ivory); }
+[data-theme="dark"] .bs-tabs { border-color: var(--line); }
+[data-theme="dark"] .bs-tab { color: var(--ivory); }
+[data-theme="dark"] .bs-tab.is-active { background: var(--ivory); color: var(--paper); }
+[data-theme="dark"] .bs-specs li span:first-child { color: var(--muted); }
+[data-theme="dark"] .gr-track { background: rgba(248, 245, 239, 0.16); }
+[data-theme="dark"] .gr-fill { background: var(--ivory); }
+[data-theme="dark"] .guide-row { border-color: rgba(248, 245, 239, 0.25); }
+[data-theme="dark"] .gr-val small { color: var(--muted); }
+[data-theme="dark"] .marquee-track i { color: #D2B48A; }
+
+/* Forms */
+[data-theme="dark"] .field input,
+[data-theme="dark"] .field textarea,
+[data-theme="dark"] .field select { color: var(--ivory); border-bottom-color: rgba(248, 245, 239, 0.45); }
+[data-theme="dark"] .field select option { background: #1E1A16; color: var(--ivory); }
+[data-theme="dark"] .field input::placeholder,
+[data-theme="dark"] .field textarea::placeholder { color: rgba(248, 245, 239, 0.55); }
+[data-theme="dark"] .field-error { color: #E8866C; }
+[data-theme="dark"] .form-status { color: #D2B48A; }
+[data-theme="dark"] .contact-form { background: #26211C; }
+[data-theme="dark"] .contact-form .field input,
+[data-theme="dark"] .contact-form .field textarea,
+[data-theme="dark"] .contact-form .field select { color: var(--ivory); border-bottom-color: var(--line); }
+[data-theme="dark"] .contact-form .btn { color: var(--ivory); }
+[data-theme="dark"] .contact-form .btn--gold { color: var(--espresso); }
+[data-theme="dark"] .contact-info dd { color: var(--ivory); }
+
+/* Buttons */
+[data-theme="dark"] .btn--dark { color: var(--ivory); }
+[data-theme="dark"] .btn--dark:hover { background: var(--ivory); color: var(--paper); }
+[data-theme="dark"] .btn--ghost:hover { background: var(--ivory); color: var(--paper); }
+
+/* Footer stays deep espresso, text stays light */
+[data-theme="dark"] .site-footer { background: #0F0D0B; color: var(--ivory); }
+[data-theme="dark"] .footer-grid > div > p,
+[data-theme="dark"] .footer-grid ul a { color: rgba(248, 245, 239, 0.8); }
+[data-theme="dark"] .foot-h { color: #D2B48A; }
+[data-theme="dark"] .foot-bottom { color: rgba(248, 245, 239, 0.6); }
+
+/* Back to top */
+[data-theme="dark"] .back-to-top { background: var(--ivory); color: var(--paper); border-color: #D2B48A; }
+[data-theme="dark"] .back-to-top:hover { background: #D2B48A; }
+
+/* Quote */
+[data-theme="dark"] .quote-block { color: var(--ivory); }
+[data-theme="dark"] .quote-block cite { color: #D2B48A; }
+
+/* ---------- Lighting Guide · dark mode ---------- */
+[data-theme="dark"] {
+  --lg-card: #2A251F;
+  --lg-warm: linear-gradient(160deg, #2C241B 0%, #1E1A16 100%);
+}
+[data-theme="dark"] .lg-stage { background: linear-gradient(180deg, #2E2820 0%, #221D17 100%); }
+[data-theme="dark"] .lg-stage .lg-l { filter: brightness(0.95); }
+[data-theme="dark"] .lg-hang-stage { background: linear-gradient(180deg, #2A251F, #1F1B16); }
+[data-theme="dark"] .lg-lamp-stage { background: radial-gradient(70% 55% at 50% 35%, #3A3229, #1F1B16 75%); }
+[data-theme="dark"] .lg-glass,
+[data-theme="dark"] .lg-mat-panel,
+[data-theme="dark"] .lg-q-opt,
+[data-theme="dark"] .lg-calc,
+[data-theme="dark"] .lg-form-card { color: var(--ink); }
+[data-theme="dark"] .lg-opt,
+[data-theme="dark"] .lg-tab { color: var(--ink); }
+[data-theme="dark"] .lg-face--front { background: var(--lg-card); }
+[data-theme="dark"] .lg-face--back { background: #120F0C; border-color: #3A3229; }
+[data-theme="dark"] .lg-result-art { background: radial-gradient(60% 50% at 50% 35%, #3A3229, #1F1B16 75%); }
+[data-theme="dark"] .lg-status { background: rgba(185, 154, 112, 0.10); }
+[data-theme="dark"] .lg-status p { color: var(--ink); }
+[data-theme="dark"] .lg-finish button[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px var(--gold); }
+[data-theme="dark"] .lg-form-card select option { background: var(--paper); color: var(--ink); }
+[data-theme="dark"] .lg-consult .field input,
+[data-theme="dark"] .lg-consult .field textarea,
+[data-theme="dark"] .lg-consult .field select { color: var(--ink); background: #1E1A16; }
+
+/* ---- Flow: dark mode ---- */
+[data-theme="dark"] .pendant-wrap { --olive: #3B3A27; }
+[data-theme="dark"] .flow-band { background: #120F0C; }
+[data-theme="dark"] .hm-builder, [data-theme="dark"] .hm-join { background: #100D0A; }
+[data-theme="dark"] .hm-stage { background: radial-gradient(circle at 50% 30%, #2A251F, #0B0907 72%); }
+[data-theme="dark"] .hm-stage-media { background: #1C1915; }
+[data-theme="dark"] .hm-vbtn { color: var(--ivory); }
+[data-theme="dark"] .hm-stat b, [data-theme="dark"] .hm-step b { color: #D1B58A; }
+[data-theme="dark"] .hm-step h3 { color: var(--ivory); }
+[data-theme="dark"] .hm-step p { color: rgba(248, 245, 239, 0.8); }
+
+/* Home 2 new sections — dark mode */
+[data-theme="dark"] .hm-quality { background: #1A1713; }
+[data-theme="dark"] .hm-qcard { background: rgba(255, 255, 255, 0.05); border-color: rgba(209, 181, 138, 0.25); }
+[data-theme="dark"] .hm-reveal { background: #100D0A; }
+
+[data-theme="dark"] .home-2 #finish-lab, [data-theme="dark"] .home-2 #craft { background: #1A1713; }
+[data-theme="dark"] .fx-meter { background: #241F19; }
+
+[data-theme="dark"] .cf-card { background: #211D18; box-shadow: none; }
+[data-theme="dark"] .cf-card-head h3 { color: var(--ivory); }
+[data-theme="dark"] .cf-form input, [data-theme="dark"] .cf-form select, [data-theme="dark"] .cf-form textarea { background: #2A251F; color: var(--ivory); }
+[data-theme="dark"] .cf-form input:focus, [data-theme="dark"] .cf-form select:focus, [data-theme="dark"] .cf-form textarea:focus { background: #2F2A23; }
+[data-theme="dark"] .cf-form .field > label { color: var(--ivory); }
+
+/* Contact map: keep the live map readable on dark surfaces */
+[data-theme="dark"] .ct-map { background-color: #26211C; }
+[data-theme="dark"] .ct-map iframe { filter: invert(0.9) hue-rotate(180deg) saturate(0.8); }
+[data-theme="dark"] .ct-open { color: var(--ivory); }
+
+/* Booking and reach-us cards in dark mode */
+[data-theme="dark"] .ct-channels { --ct-surface: #26211C; --ct-alt: #221D18; }
+[data-theme="dark"] .ct-slots { background: var(--paper); --tint: rgba(248, 245, 239, 0.07); --ct-surface: #26211C; }
+[data-theme="dark"] .bk-confirm { background: #39332D; }
+[data-theme="dark"] .bk-step.is-active .bk-step-n { color: #1E1A16; background: var(--gold); border-color: var(--gold); }
+[data-theme="dark"] .bk-go { color: #1E1A16; }
+[data-theme="dark"] .bk-day-meta { color: rgba(248, 245, 239, 0.85); }
+[data-theme="dark"] .bk-time-clock { color: var(--ink); }
+[data-theme="dark"] .bk-time-tag { color: #D2B48A; }
+[data-theme="dark"] .bk-panel-date { color: var(--ink); }
+[data-theme="dark"] .bk-day:disabled .bk-day-meta { color: rgba(248, 245, 239, 0.6); }
+[data-theme="dark"] .bk-time:not(:disabled):hover { box-shadow: 0 20px 36px -28px rgba(0, 0, 0, 0.6); }
+
+/* FAQ and atelier stay dark in dark mode so their text remains readable */
+[data-theme="dark"] .ct-faq { background: var(--paper); }
+[data-theme="dark"] .ct-atelier { background: #39332D; }
+[data-theme="dark"] .ct-atelier .h2 { color: var(--ivory); }
+[data-theme="dark"] .ct-atelier .h2 em, [data-theme="dark"] .ct-atelier .eyebrow { color: #D2B48A; }
+[data-theme="dark"] .ct-shot figcaption { color: rgba(248, 245, 239, 0.8); }
+
+/* Contact hero stays on its dark surface in both themes */
+[data-theme="dark"] .ct-hero { background: #1E1A16; }
+
+/* Quick shop keeps its dark surface in dark mode */
+[data-theme="dark"] .quick { background: var(--paper); }
+
+/* Promise section keeps its dark surface in dark mode */
+[data-theme="dark"] .promise { background: var(--paper); }
+
+/* Categories section keeps its dark surface in dark mode */
+[data-theme="dark"] #categories { background: var(--paper); }
+
+/* All sections use a black background in dark mode, except the hero sections.
+   The html/body prefix raises specificity above the light-mode section rules. */
+html[data-theme="dark"] body section:not(.hero) { background: #000000 !important; }
+/* Sections styled by id in the light stylesheet */
+[data-theme="dark"] #signature,
+[data-theme="dark"] #edit,
+[data-theme="dark"] #kelvin,
+[data-theme="dark"] #dimmer,
+[data-theme="dark"] #reveal,
+[data-theme="dark"] #studio,
+[data-theme="dark"] #statement { background: #000000 !important; }
+
+/* Light cards inside the now-black sections: give them a dark surface so their text stays visible */
+[data-theme="dark"] .spot-info,
+[data-theme="dark"] .guide-card:not(.is-featured) { background: #211D18; border-color: rgba(248, 245, 239, 0.16); }
+[data-theme="dark"] .guide-card:not(.is-featured) .gc-icon { background: rgba(210, 180, 138, 0.14); color: #D2B48A; }
+[data-theme="dark"] .lg-hang .lg-ctrl { background: #211D18; border-color: rgba(248, 245, 239, 0.16); }
+/* Consultation form card: solid dark surface instead of the light gradient */
+[data-theme="dark"] .lg-form-card { background: #211D18; border-color: rgba(248, 245, 239, 0.16); }

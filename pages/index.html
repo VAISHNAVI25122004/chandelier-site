@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aurelle — handcrafted chandeliers, pendants and lighting for considered interiors.">
+  <title>Aurelle | Chandeliers &amp; Lighting</title>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body class="home-1">
+
+  <!-- Page loader -->
+  <div class="loader" aria-hidden="true"><span class="loader-mark">Aurelle</span></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header (identical on every page) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="Aurelle home">
+        <span class="logo-icon"><i class="fa-solid fa-lightbulb"></i></span>
+        <span class="logo-text">Aurelle<small>Lighting &amp; Chandeliers</small></span>
+      </a>
+      <nav class="main-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li class="has-dropdown">
+            <a href="index.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false" aria-current="page">Home <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i></a>
+            <ul class="dropdown">
+              <li><a href="index.html">Home One <span class="nav-tag">Classic</span></a></li>
+              <li><a href="home-2.html">Home Two <span class="nav-tag">Studio</span></a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-dropdown">
+            <a href="products.html" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Products <i class="fa-solid fa-chevron-down dropdown-caret" aria-hidden="true"></i></a>
+            <ul class="dropdown dropdown--split">
+              <li class="dd-all"><a href="products.html">All products</a></li>
+              <li class="dd-col"><span class="dd-head">By room</span>
+                <ul>
+                  <li><a href="products.html?room=living#shop">Living room</a></li>
+                  <li><a href="products.html?room=dining#shop">Dining room</a></li>
+                  <li><a href="products.html?room=bedroom#shop">Bedroom</a></li>
+                  <li><a href="products.html?room=foyer#shop">Foyer</a></li>
+                  <li><a href="products.html?room=stairwell#shop">Stairwell</a></li>
+                </ul>
+              </li>
+              <li class="dd-col"><span class="dd-head">By style</span>
+                <ul>
+                  <li><a href="products.html?style=classic#shop">Classical</a></li>
+                  <li><a href="products.html?style=contemporary#shop">Contemporary</a></li>
+                  <li><a href="products.html?style=organic#shop">Organic</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li><a href="lighting-guide.html">Lighting Guide</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-shop-mobile"><a href="products.html" class="btn btn--gold">Shop Now</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="icon-btn icon-badge" type="button" data-open-drawer="wish" aria-label="Open wishlist"><i class="fa-regular fa-heart"></i><span class="badge" data-badge="wish" data-zero="true">0</span></button>
+        <button class="icon-btn icon-badge" type="button" data-open-drawer="cart" aria-label="Open cart"><i class="fa-solid fa-bag-shopping"></i><span class="badge" data-badge="cart" data-zero="true">0</span></button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn dir-toggle" id="dirToggle" type="button" aria-label="Switch to right-to-left layout" aria-pressed="false">RTL</button>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+        <a href="products.html" class="btn btn--gold nav-shop">Shop Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. Home hero: contact layout, rotating copy, continuous pendant marquee -->
+    <div class="hero-track">
+    <section class="hero ct-hero hm-hero" data-hero aria-label="Aurelle designer lamps">
+      <div class="ct-hero-bg" aria-hidden="true">
+        <span class="ct-beam"></span><span class="ct-beam ct-beam--b"></span><span class="ct-beam ct-beam--c"></span>
+      </div>
+      <div class="container ct-hero-grid">
+        <div class="ct-hero-copy">
+          <div class="hm-slides" data-hm>
+            <div class="hm-slide is-on" data-hm-slide>
+              <span class="eyebrow">Concept of new collection</span>
+              <h1 class="display hm-title">Designer lamps</h1>
+              <p class="lead">Hand-finished pendants in brushed brass and warm glass, made to make every room feel considered.</p>
+            </div>
+            <div class="hm-slide" data-hm-slide aria-hidden="true" inert>
+              <span class="eyebrow">New in the studio</span>
+              <h1 class="display hm-title">Sculpture in light</h1>
+              <p class="lead">Ribbon forms in matte black with a gold lining, and oval rings that frame a soft, low glow.</p>
+            </div>
+            <div class="hm-slide" data-hm-slide aria-hidden="true" inert>
+              <span class="eyebrow">Warm glass</span>
+              <h1 class="display hm-title">Warm glass, soft glow</h1>
+              <p class="lead">Smoke-tinted globes and fine wire cages that turn a plain ceiling into a point of interest.</p>
+            </div>
+            <div class="hm-slide" data-hm-slide aria-hidden="true" inert>
+              <span class="eyebrow">Designed for you</span>
+              <h1 class="display hm-title">Lighting planned for you</h1>
+              <p class="lead">Book a designer to plan the height, the glow and the layout, from the first sketch to the final fitting.</p>
+            </div>
+          </div>
+          <div class="hero-actions hero-fade">
+            <a class="btn btn--gold" href="products.html">Shop the collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn--ghost" href="contact.html">Book a consultation</a>
+          </div>
+          <div class="hm-dots hero-fade" role="group" aria-label="Choose a highlight">
+            <button type="button" class="hm-dot is-on" data-hm-dot aria-label="Highlight 1" aria-pressed="true"></button>
+            <button type="button" class="hm-dot" data-hm-dot aria-label="Highlight 2" aria-pressed="false"></button>
+            <button type="button" class="hm-dot" data-hm-dot aria-label="Highlight 3" aria-pressed="false"></button>
+            <button type="button" class="hm-dot" data-hm-dot aria-label="Highlight 4" aria-pressed="false"></button>
+          </div>
+        </div>
+        <figure class="ct-hero-art hero-fade">
+          <div class="ct-arch hm-arch" role="img" aria-label="Pendant lamps moving across the frame: a spiral ribbon, a smoke glass globe, an oval ring and a geometric cage">
+            <div class="hm-marquee" aria-hidden="true">
+              <div class="hm-track">
+                <span class="hm-item"><img src="../assets/images/pendant-spiral.webp" alt=""></span>
+                <span class="hm-item"><img src="../assets/images/pendant-globe.webp" alt=""></span>
+                <span class="hm-item"><img src="../assets/images/pendant-oval.webp" alt=""></span>
+                <span class="hm-item"><img src="../assets/images/pendant-cage.webp" alt=""></span>
+                <span class="hm-item"><img src="../assets/images/pendant-spiral.webp" alt=""></span>
+                <span class="hm-item"><img src="../assets/images/pendant-globe.webp" alt=""></span>
+                <span class="hm-item"><img src="../assets/images/pendant-oval.webp" alt=""></span>
+                <span class="hm-item"><img src="../assets/images/pendant-cage.webp" alt=""></span>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+    </div>
+
+    <!-- 2. Category showcase -->
+    <section class="section categories bg-ivory" id="categories">
+      <div class="container cat-grid">
+        <div class="cat-intro" data-reveal>
+          <span class="eyebrow">Shop by category</span>
+          <h2 class="h2" data-split>Find the light that fits your rhythm</h2>
+        </div>
+        <ul class="cat-list">
+          <li data-aos="fade-up">
+            <a href="services.html" class="cat-row">
+              <span class="cat-num">01</span>
+              <span class="cat-name">Chandeliers</span>
+              <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+              <span class="cat-thumb media" style="--img: url('../images/crystal-chandelier.webp')"></span>
+            </a>
+          </li>
+          <li data-aos="fade-up" data-aos-delay="80">
+            <a href="services.html" class="cat-row">
+              <span class="cat-num">02</span>
+              <span class="cat-name">Pendants</span>
+              <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+              <span class="cat-thumb media" style="--img: url('../images/brass-dome-pendants.webp')"></span>
+            </a>
+          </li>
+          <li data-aos="fade-up" data-aos-delay="160">
+            <a href="services.html" class="cat-row">
+              <span class="cat-num">03</span>
+              <span class="cat-name">Wall &amp; Sconces</span>
+              <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+              <span class="cat-thumb media" style="--img: url('../images/round-mirror.webp')"></span>
+            </a>
+          </li>
+          <li data-aos="fade-up" data-aos-delay="240">
+            <a href="services.html" class="cat-row">
+              <span class="cat-num">04</span>
+              <span class="cat-name">Table &amp; Floor</span>
+              <span class="cat-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+              <span class="cat-thumb media" style="--img: url('../images/living-room-lamp.webp')"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3 · THE NEW CLASSIC — a pinned circle; the pendant changes as you scroll -->
+    <div class="pendant-track" data-pendants id="pendants">
+      <section class="pendant-wrap" aria-label="Pendant showcase">
+        <div class="container pendant-grid">
+          <div class="pd-copy">
+            <span class="eyebrow">The new classic</span>
+            <h2 class="h2 pd-title" aria-live="polite">
+              <span class="pd-name is-on" data-pd-name>Woven drum</span>
+              <span class="pd-name" data-pd-name>Cage cube</span>
+              <span class="pd-name" data-pd-name>Smoked dome</span>
+              <span class="pd-name" data-pd-name>Crystal sphere</span>
+            </h2>
+            <p class="lead pd-desc" data-pd-desc>Clean design that feels timeless in every room.</p>
+            <div class="pd-dots" role="tablist" aria-label="Choose a pendant">
+              <button class="pd-dot is-on" type="button" data-pd-dot="0" data-desc="Clean design that feels timeless in every room." aria-label="Woven drum"></button>
+              <button class="pd-dot" type="button" data-pd-dot="1" data-desc="Sharp geometry, warm light, no clutter." aria-label="Cage cube"></button>
+              <button class="pd-dot" type="button" data-pd-dot="2" data-desc="Smoked glass that softens the glow." aria-label="Smoked dome"></button>
+              <button class="pd-dot" type="button" data-pd-dot="3" data-desc="Thousands of drops, one quiet sphere." aria-label="Crystal sphere"></button>
+            </div>
+            <span class="pd-count"><b data-pd-no>01</b> / 04</span>
+          </div>
+          <div class="pd-stage">
+            <div class="pd-circle">
+              <div class="pd-glow" aria-hidden="true"></div>
+              <svg class="pd-ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="pdRing" d="M100,186 a86,86 0 1,1 0,-172 a86,86 0 1,1 0,172"/></defs><text text-anchor="middle"><textPath href="#pdRing" startOffset="50%" textLength="510" lengthAdjust="spacing">THE NEW CLASSIC · LIGHT FOR EVERY ROOM ·</textPath></text></svg>
+              <div class="pd-item" data-pd-item>
+                <svg viewBox="0 0 400 520" aria-hidden="true">
+                  <line x1="200" y1="0" x2="200" y2="150" stroke="#F4EBDD" stroke-width="2"/>
+                  <rect x="186" y="140" width="28" height="30" rx="6" fill="#B8865A"/>
+                  <g stroke="rgba(120,90,55,.38)" stroke-width="1.5"><line x1="70" y1="226" x2="70" y2="344"/><line x1="92" y1="226" x2="92" y2="344"/><line x1="114" y1="226" x2="114" y2="344"/><line x1="136" y1="226" x2="136" y2="344"/><line x1="158" y1="226" x2="158" y2="344"/><line x1="180" y1="226" x2="180" y2="344"/><line x1="202" y1="226" x2="202" y2="344"/><line x1="224" y1="226" x2="224" y2="344"/><line x1="246" y1="226" x2="246" y2="344"/><line x1="268" y1="226" x2="268" y2="344"/><line x1="290" y1="226" x2="290" y2="344"/><line x1="312" y1="226" x2="312" y2="344"/><line x1="330" y1="226" x2="330" y2="344"/></g>
+                  <path d="M110 220 L290 220 L360 285 L290 350 L110 350 L40 285 Z" fill="#EFE4CF" stroke="#D8C6A6"/>
+                  <ellipse cx="200" cy="352" rx="96" ry="12" fill="#FFF6E6"/>
+                  <rect x="186" y="350" width="28" height="30" rx="6" fill="#B8865A"/>
+                </svg>
+              </div>
+              <div class="pd-item" data-pd-item>
+                <svg viewBox="0 0 400 520" aria-hidden="true">
+                  <line x1="200" y1="0" x2="200" y2="160" stroke="#1E1B17" stroke-width="2"/>
+                  <g fill="none" stroke="#1E1B17" stroke-width="6" stroke-linejoin="round"><polygon points="200,160 300,220 200,280 100,220"/><polygon points="100,220 200,280 200,380 100,320"/><polygon points="300,220 200,280 200,380 300,320"/></g>
+                  <circle cx="200" cy="270" r="92" fill="url(#pdBulb)"/>
+                  <circle cx="200" cy="290" r="30" fill="#FFF1CC"/>
+                  <defs><radialGradient id="pdBulb"><stop offset="0" stop-color="#FFE7B0" stop-opacity=".7"/><stop offset="1" stop-color="#FFE7B0" stop-opacity="0"/></radialGradient></defs>
+                </svg>
+              </div>
+              <div class="pd-item" data-pd-item>
+                <svg viewBox="0 0 400 520" aria-hidden="true">
+                  <line x1="200" y1="0" x2="200" y2="160" stroke="#F4EBDD" stroke-width="2"/>
+                  <path d="M96 300 C96 190 150 160 200 160 C250 160 304 190 304 300 Z" fill="#3B342D" stroke="rgba(255,255,255,.18)"/>
+                  <path d="M122 252 C138 206 168 186 192 180" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="6" stroke-linecap="round"/>
+                  <ellipse cx="200" cy="312" rx="112" ry="22" fill="#FFE7B0" opacity=".7"/>
+                  <rect x="88" y="296" width="224" height="16" rx="8" fill="#C9A46E"/>
+                </svg>
+              </div>
+              <div class="pd-item" data-pd-item>
+                <svg viewBox="0 0 400 520" aria-hidden="true">
+                  <line x1="200" y1="0" x2="200" y2="170" stroke="#F4EBDD" stroke-width="2"/>
+                  <rect x="160" y="166" width="80" height="12" rx="6" fill="#C9A46E"/>
+                  <g data-crystals></g>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 3. Signature collection (sticky text, stacked scaling cards) -->
+    <section class="section signature bg-ivory" id="signature">
+      <div class="container sig-grid">
+        <div class="sig-sticky">
+          <span class="eyebrow" data-reveal>Signature collection</span>
+          <h2 class="display" data-split>The Aurelle Crown Series</h2>
+          <p class="lead" data-reveal>Three sculptural statements, each built around a single gesture of light. Made in small batches in our atelier.</p>
+          <a href="services.html" class="btn btn--dark magnetic" data-reveal>Explore the series <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="sig-stack">
+          <figure class="sig-card sig-card--a" data-stack>
+            <div class="media" style="--img: url('../images/sphere-chandelier.webp')"></div>
+            <figcaption>Corona No. 01 <span>Hand-blown glass</span></figcaption>
+          </figure>
+          <figure class="sig-card sig-card--b" data-stack>
+            <div class="media media--dark" style="--img: url('../images/spiral-pendant.webp')"></div>
+            <figcaption>Halo No. 02 <span>Patinated brass</span></figcaption>
+          </figure>
+          <figure class="sig-card sig-card--c" data-stack>
+            <div class="media" style="--img: url('../images/staircase-chandelier.webp')"></div>
+            <figcaption>Vesper No. 03 <span>Sculpted crystal</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- The Edit: auto-scrolling shingled rail; the centre card opens -->
+    <section class="section edit" id="edit">
+      <div class="container">
+        <div class="edit-head">
+          <div data-reveal>
+            <span class="eyebrow">The edit</span>
+            <h2 class="h2" data-split>Eight pieces our designers would light their own home with</h2>
+          </div>
+          <p class="lead" data-reveal>The rail moves on its own. The piece at the centre opens to show its details. Hover to pause, or pick one below.</p>
+        </div>
+        <div class="shingle" data-shingle>
+          <div class="shingle-track">
+          <article class="shingle-frame" data-frame="p-aurora" data-index="0" tabindex="0">
+            <div class="frame-photo media" style="--img: url('../images/ornate-ceiling.webp')"><span class="frame-label">Aurora Cascade Chandelier</span></div>
+            <div class="frame-caption">
+              <h3>Aurora Cascade Chandelier</h3>
+              <p class="bs-price">€ 2,340</p>
+              <p class="lead">Twenty-four hand-cut crystal drops on a sculpted brass frame, made for double-height entrances.</p>
+              <div class="edit-actions">
+                <button class="btn btn--dark add-btn" type="button" data-add-id="p-aurora" data-name="Aurora Cascade Chandelier" data-price="€ 2,340">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+                <button class="wish-btn" type="button" data-wish-id="p-aurora" data-name="Aurora Cascade Chandelier" data-price="€ 2,340" aria-label="Save Aurora Cascade Chandelier to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+            </div>
+          </article>
+          <article class="shingle-frame is-open" data-frame="p-ember" data-index="1" tabindex="0">
+            <div class="frame-photo media" style="--img: url('../images/edison-bulbs.webp')"><span class="frame-label">Ember Glass Pendant</span></div>
+            <div class="frame-caption">
+              <h3>Ember Glass Pendant</h3>
+              <p class="bs-price">€ 390</p>
+              <p class="lead">A single hand-blown amber shade that warms the table below it.</p>
+              <div class="edit-actions">
+                <button class="btn btn--dark add-btn" type="button" data-add-id="p-ember" data-name="Ember Glass Pendant" data-price="€ 390">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+                <button class="wish-btn" type="button" data-wish-id="p-ember" data-name="Ember Glass Pendant" data-price="€ 390" aria-label="Save Ember Glass Pendant to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+            </div>
+          </article>
+          <article class="shingle-frame" data-frame="p-sable-table" data-index="2" tabindex="0">
+            <div class="frame-photo media" style="--img: url('../images/round-mirror.webp')"><span class="frame-label">Sable Table Lamp</span></div>
+            <div class="frame-caption">
+              <h3>Sable Table Lamp</h3>
+              <p class="bs-price">€ 310</p>
+              <p class="lead">Ivory linen shade on a slender ceramic base, for bedside tables and reading corners.</p>
+              <div class="edit-actions">
+                <button class="btn btn--dark add-btn" type="button" data-add-id="p-sable-table" data-name="Sable Table Lamp" data-price="€ 310">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+                <button class="wish-btn" type="button" data-wish-id="p-sable-table" data-name="Sable Table Lamp" data-price="€ 310" aria-label="Save Sable Table Lamp to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+            </div>
+          </article>
+          <article class="shingle-frame" data-frame="p-halo" data-index="3" tabindex="0">
+            <div class="frame-photo media" style="--img: url('../images/living-room-lamp.webp')"><span class="frame-label">Halo Arc Floor Lamp</span></div>
+            <div class="frame-caption">
+              <h3>Halo Arc Floor Lamp</h3>
+              <p class="bs-price">€ 720</p>
+              <p class="lead">An arched brass stem that reaches over a sofa, with a softened glow.</p>
+              <div class="edit-actions">
+                <button class="btn btn--dark add-btn" type="button" data-add-id="p-halo" data-name="Halo Arc Floor Lamp" data-price="€ 720">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+                <button class="wish-btn" type="button" data-wish-id="p-halo" data-name="Halo Arc Floor Lamp" data-price="€ 720" aria-label="Save Halo Arc Floor Lamp to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+            </div>
+          </article>
+          <article class="shingle-frame" data-frame="p-lumen" data-index="4" tabindex="0">
+            <div class="frame-photo media" style="--img: url('../images/drum-shades.webp')"><span class="frame-label">Lumen Drop Pendant</span></div>
+            <div class="frame-caption">
+              <h3>Lumen Drop Pendant</h3>
+              <p class="bs-price">€ 455</p>
+              <p class="lead">Frosted glass drops on a brushed brass bar, sized for a long dining table.</p>
+              <div class="edit-actions">
+                <button class="btn btn--dark add-btn" type="button" data-add-id="p-lumen" data-name="Lumen Drop Pendant" data-price="€ 455">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+                <button class="wish-btn" type="button" data-wish-id="p-lumen" data-name="Lumen Drop Pendant" data-price="€ 455" aria-label="Save Lumen Drop Pendant to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+            </div>
+          </article>
+          <article class="shingle-frame" data-frame="p-cadence" data-index="5" tabindex="0">
+            <div class="frame-photo media" style="--img: url('../images/hanging-plants.webp')"><span class="frame-label">Cadence Wall Sconce</span></div>
+            <div class="frame-caption">
+              <h3>Cadence Wall Sconce</h3>
+              <p class="bs-price">€ 280</p>
+              <p class="lead">A slim bronze sconce with a linen shade, made for corridors and bedsides.</p>
+              <div class="edit-actions">
+                <button class="btn btn--dark add-btn" type="button" data-add-id="p-cadence" data-name="Cadence Wall Sconce" data-price="€ 280">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+                <button class="wish-btn" type="button" data-wish-id="p-cadence" data-name="Cadence Wall Sconce" data-price="€ 280" aria-label="Save Cadence Wall Sconce to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+            </div>
+          </article>
+          <article class="shingle-frame" data-frame="p-aster" data-index="6" tabindex="0">
+            <div class="frame-photo media" style="--img: url('../images/staircase-chandelier.webp')"><span class="frame-label">Aster Crystal Chandelier</span></div>
+            <div class="frame-caption">
+              <h3>Aster Crystal Chandelier</h3>
+              <p class="bs-price">€ 1,640</p>
+              <p class="lead">A tiered crystal chandelier with warm brass arms and hand-cut drops.</p>
+              <div class="edit-actions">
+                <button class="btn btn--dark add-btn" type="button" data-add-id="p-aster" data-name="Aster Crystal Chandelier" data-price="€ 1,640">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+                <button class="wish-btn" type="button" data-wish-id="p-aster" data-name="Aster Crystal Chandelier" data-price="€ 1,640" aria-label="Save Aster Crystal Chandelier to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+            </div>
+          </article>
+          <article class="shingle-frame" data-frame="p-mirage" data-index="7" tabindex="0">
+            <div class="frame-photo media" style="--img: url('../images/paper-lanterns.webp')"><span class="frame-label">Mirage Table Light</span></div>
+            <div class="frame-caption">
+              <h3>Mirage Table Light</h3>
+              <p class="bs-price">€ 265</p>
+              <p class="lead">A hand-blown opal globe on a walnut base, glowing softly from any side table.</p>
+              <div class="edit-actions">
+                <button class="btn btn--dark add-btn" type="button" data-add-id="p-mirage" data-name="Mirage Table Light" data-price="€ 265">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+                <button class="wish-btn" type="button" data-wish-id="p-mirage" data-name="Mirage Table Light" data-price="€ 265" aria-label="Save Mirage Table Light to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+            </div>
+          </article>
+          </div>
+        </div>
+        <div class="shingle-dots" role="tablist" aria-label="Choose a piece">
+          <button class="sdot" type="button" role="tab" data-dot="p-aurora" data-dot-index="0" aria-label="Show Aurora Cascade Chandelier"></button>
+          <button class="sdot is-active" type="button" role="tab" data-dot="p-ember" data-dot-index="1" aria-label="Show Ember Glass Pendant"></button>
+          <button class="sdot" type="button" role="tab" data-dot="p-sable-table" data-dot-index="2" aria-label="Show Sable Table Lamp"></button>
+          <button class="sdot" type="button" role="tab" data-dot="p-halo" data-dot-index="3" aria-label="Show Halo Arc Floor Lamp"></button>
+          <button class="sdot" type="button" role="tab" data-dot="p-lumen" data-dot-index="4" aria-label="Show Lumen Drop Pendant"></button>
+          <button class="sdot" type="button" role="tab" data-dot="p-cadence" data-dot-index="5" aria-label="Show Cadence Wall Sconce"></button>
+          <button class="sdot" type="button" role="tab" data-dot="p-aster" data-dot-index="6" aria-label="Show Aster Crystal Chandelier"></button>
+          <button class="sdot" type="button" role="tab" data-dot="p-mirage" data-dot-index="7" aria-label="Show Mirage Table Light"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive bestsellers (tabs + tilt) -->
+    <section class="section bestsellers" id="bestsellers">
+      <div class="container">
+        <div class="bs-tabs-wrap" data-tabs>
+          <header class="bs-head">
+            <div data-reveal>
+              <span class="eyebrow">Interactive bestsellers</span>
+              <h2 class="h2" data-split>Our most-loved pieces</h2>
+            </div>
+            <div class="bs-tabs" role="tablist" aria-label="Bestseller categories">
+              <button class="bs-tab is-active" role="tab" aria-selected="true" data-tab="pendant" type="button">Pendants</button>
+              <button class="bs-tab" role="tab" aria-selected="false" data-tab="chandelier" type="button">Chandeliers</button>
+              <button class="bs-tab" role="tab" aria-selected="false" data-tab="wall" type="button">Wall</button>
+            </div>
+          </header>
+
+          <article class="bs-panel is-active" data-panel="pendant" role="tabpanel">
+            <div class="bs-visual"><div class="tilt-frame"><div class="media" style="--img: url('../images/brass-dome-pendants.webp')"></div></div></div>
+            <div>
+              <span class="eyebrow">Bestseller No. 1</span>
+              <h3 class="bs-name">Opal Drum Pendant</h3>
+              <p class="bs-price">€ 485</p>
+              <p class="lead">A soft, diffused glow in hand-blown opal glass, sized for dining tables and kitchen islands.</p>
+              <ul class="bs-specs">
+                <li><span>Diameter</span><span>45 cm</span></li>
+                <li><span>Finish</span><span>Brushed brass</span></li>
+                <li><span>Lighting</span><span>Warm 2700K</span></li>
+              </ul>
+              <a href="contact.html" class="btn btn--dark magnetic">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="bs-panel" data-panel="chandelier" role="tabpanel">
+            <div class="bs-visual"><div class="tilt-frame"><div class="media media--dark" style="--img: url('../images/crystal-chandelier.webp')"></div></div></div>
+            <div>
+              <span class="eyebrow">Bestseller No. 2</span>
+              <h3 class="bs-name">Maison Bloom Chandelier</h3>
+              <p class="bs-price">€ 1,920</p>
+              <p class="lead">Eighteen hand-cut crystal petals arranged in three tiers, designed to anchor a grand entrance.</p>
+              <ul class="bs-specs">
+                <li><span>Diameter</span><span>80 cm</span></li>
+                <li><span>Finish</span><span>Champagne gold</span></li>
+                <li><span>Lighting</span><span>12 lights</span></li>
+              </ul>
+              <a href="contact.html" class="btn btn--dark magnetic">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="bs-panel" data-panel="wall" role="tabpanel">
+            <div class="bs-visual"><div class="tilt-frame"><div class="media" style="--img: url('../images/round-mirror.webp')"></div></div></div>
+            <div>
+              <span class="eyebrow">Bestseller No. 3</span>
+              <h3 class="bs-name">Linea Wall Sconce</h3>
+              <p class="bs-price">€ 265</p>
+              <p class="lead">A slim, architectural sconce that washes the wall in light and pairs with bedside and corridor settings.</p>
+              <ul class="bs-specs">
+                <li><span>Height</span><span>60 cm</span></li>
+                <li><span>Finish</span><span>Espresso matte</span></li>
+                <li><span>Lighting</span><span>Warm 2700K</span></li>
+              </ul>
+              <a href="contact.html" class="btn btn--dark magnetic">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Room-by-room gallery (pinned horizontal scroll) -->
+    <section class="gallery" data-hscroll id="rooms">
+      <div class="container gallery-head">
+        <div>
+          <span class="eyebrow">Room by room</span>
+          <h2 class="h2" data-split>Light, one room at a time</h2>
+        </div>
+        <p class="lead" data-reveal>Scroll through the rooms we have lit, from quiet bedrooms to grand dining halls.</p>
+      </div>
+      <div class="hs-track">
+        <figure class="hs-item">
+          <div class="media" data-zoom style="--img: url('../images/kitchen-island.webp')"></div>
+          <figcaption><strong>The Dining Room</strong><span>Opal Drum · Maison Bloom</span></figcaption>
+        </figure>
+        <figure class="hs-item">
+          <div class="media media--dark" data-zoom style="--img: url('../images/grand-hall.webp')"></div>
+          <figcaption><strong>The Grand Foyer</strong><span>Maison Bloom Chandelier</span></figcaption>
+        </figure>
+        <figure class="hs-item">
+          <div class="media" data-zoom style="--img: url('../images/round-mirror.webp')"></div>
+          <figcaption><strong>The Bedroom</strong><span>Linea Wall Sconce pair</span></figcaption>
+        </figure>
+        <figure class="hs-item">
+          <div class="media media--dark" data-zoom style="--img: url('../images/living-rings.webp')"></div>
+          <figcaption><strong>The Living Room</strong><span>Corona No. 01 Pendant</span></figcaption>
+        </figure>
+        <figure class="hs-item">
+          <div class="media" data-zoom style="--img: url('../images/staircase-chandelier.webp')"></div>
+          <figcaption><strong>The Staircase</strong><span>Vesper Linear Series</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 7. Style exploration (tabbed editorial panels) -->
+    <section class="section styles" id="styles">
+      <div class="container styles-grid" data-tabs>
+        <div class="styles-nav">
+          <span class="eyebrow" data-reveal>Style exploration</span>
+          <h2 class="h2" data-split>Which light speaks to you?</h2>
+          <div class="style-buttons" role="tablist" aria-label="Lighting styles">
+            <button class="style-btn is-active" role="tab" aria-selected="true" data-tab="classic" type="button">Classical <i class="fa-solid fa-gem"></i></button>
+            <button class="style-btn" role="tab" aria-selected="false" data-tab="contemporary" type="button">Contemporary <i class="fa-solid fa-gem"></i></button>
+            <button class="style-btn" role="tab" aria-selected="false" data-tab="organic" type="button">Organic <i class="fa-solid fa-gem"></i></button>
+          </div>
+        </div>
+
+        <div class="styles-panels">
+          <article class="style-panel is-active" data-panel="classic" role="tabpanel">
+            <div class="media" data-zoom style="--img: url('../images/ornate-ceiling.webp')"></div>
+            <div>
+              <h3>Classical elegance</h3>
+              <p class="lead">Ornate arms, crystal drops and warm metal finishes, for homes that honour proportion and tradition.</p>
+              <ul class="style-tags"><li>Crystal</li><li>Antique brass</li><li>Symmetry</li></ul>
+            </div>
+          </article>
+          <article class="style-panel" data-panel="contemporary" role="tabpanel">
+            <div class="media media--dark" data-zoom style="--img: url('../images/spiral-pendant.webp')"></div>
+            <div>
+              <h3>Contemporary clarity</h3>
+              <p class="lead">Clean lines, matte finishes and sculptural forms that bring restraint and a sense of calm to modern spaces.</p>
+              <ul class="style-tags"><li>Matte black</li><li>Linear forms</li><li>Minimal</li></ul>
+            </div>
+          </article>
+          <article class="style-panel" data-panel="organic" role="tabpanel">
+            <div class="media" data-zoom style="--img: url('../images/hanging-plants.webp')"></div>
+            <div>
+              <h3>Organic warmth</h3>
+              <p class="lead">Hand-blown glass, natural textures and soft diffusion, inspired by light through leaves and linen.</p>
+              <ul class="style-tags"><li>Hand-blown</li><li>Linen shades</li><li>Soft glow</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Quick shop: spotlight stage with circular product rail -->
+    <section class="section quick" id="quick-shop">
+      <div class="container">
+        <div class="edit-head">
+          <div data-reveal>
+            <span class="eyebrow">Quick shop</span>
+            <h2 class="h2" data-split>Six new arrivals, one at a time</h2>
+          </div>
+          <p class="lead" data-reveal>Select a piece to see it up close, then save it or add it to your cart.</p>
+        </div>
+        <div class="spot" data-spot>
+          <div class="spot-stage">
+        <article class="spot-item is-active" data-item="p-vesper">
+          <div class="spot-photo"><span class="spot-index">01</span><div class="media" style="--img: url('../images/cage-pendant.webp')"></div></div>
+          <div class="spot-info">
+            <span class="eyebrow">Linear pendant</span>
+            <h3>Vesper Linear Pendant</h3>
+            <p class="spot-price">€ 560</p>
+            <p class="lead">A slim brass bar of frosted glass, sized to run above a kitchen island or long table.</p>
+            <div class="edit-actions">
+              <button class="btn btn--dark add-btn" type="button" data-add-id="p-vesper" data-name="Vesper Linear Pendant" data-price="€ 560">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+              <button class="wish-btn" type="button" data-wish-id="p-vesper" data-name="Vesper Linear Pendant" data-price="€ 560" aria-label="Save Vesper Linear Pendant to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+            </div>
+          </div>
+        </article>
+        <article class="spot-item" data-item="p-mini-sconce">
+          <div class="spot-photo"><span class="spot-index">02</span><div class="media" style="--img: url('../images/sphere-chandelier.webp')"></div></div>
+          <div class="spot-info">
+            <span class="eyebrow">Wall light</span>
+            <h3>Sable Mini Sconce</h3>
+            <p class="spot-price">€ 265</p>
+            <p class="lead">A compact bronze sconce with a linen shade, made for narrow corridors and bedsides.</p>
+            <div class="edit-actions">
+              <button class="btn btn--dark add-btn" type="button" data-add-id="p-mini-sconce" data-name="Sable Mini Sconce" data-price="€ 265">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+              <button class="wish-btn" type="button" data-wish-id="p-mini-sconce" data-name="Sable Mini Sconce" data-price="€ 265" aria-label="Save Sable Mini Sconce to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+            </div>
+          </div>
+        </article>
+        <article class="spot-item" data-item="p-bloom-petite">
+          <div class="spot-photo"><span class="spot-index">03</span><div class="media" style="--img: url('../images/brass-dome-pendants.webp')"></div></div>
+          <div class="spot-info">
+            <span class="eyebrow">Chandelier</span>
+            <h3>Bloom Petite Chandelier</h3>
+            <p class="spot-price">€ 880</p>
+            <p class="lead">Twelve crystal petals on a compact frame, a softer alternative to a full chandelier.</p>
+            <div class="edit-actions">
+              <button class="btn btn--dark add-btn" type="button" data-add-id="p-bloom-petite" data-name="Bloom Petite Chandelier" data-price="€ 880">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+              <button class="wish-btn" type="button" data-wish-id="p-bloom-petite" data-name="Bloom Petite Chandelier" data-price="€ 880" aria-label="Save Bloom Petite Chandelier to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+            </div>
+          </div>
+        </article>
+        <article class="spot-item" data-item="p-opal">
+          <div class="spot-photo"><span class="spot-index">04</span><div class="media" style="--img: url('../images/paper-lanterns.webp')"></div></div>
+          <div class="spot-info">
+            <span class="eyebrow">Table light</span>
+            <h3>Opal Sphere Table Light</h3>
+            <p class="spot-price">€ 240</p>
+            <p class="lead">A hand-blown opal globe on a walnut base, glowing gently from any side table.</p>
+            <div class="edit-actions">
+              <button class="btn btn--dark add-btn" type="button" data-add-id="p-opal" data-name="Opal Sphere Table Light" data-price="€ 240">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+              <button class="wish-btn" type="button" data-wish-id="p-opal" data-name="Opal Sphere Table Light" data-price="€ 240" aria-label="Save Opal Sphere Table Light to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+            </div>
+          </div>
+        </article>
+            <article class="spot-item" data-item="p-nova">
+              <div class="spot-photo"><span class="spot-index">05</span><div class="media" style="--img: url('../images/edison-bulbs.webp')"></div></div>
+              <div class="spot-info">
+                <span class="eyebrow">Wall light</span>
+                <h3>Nova Linear Sconce</h3>
+                <p class="spot-price">€ 310</p>
+                <p class="lead">A slim brass sconce with a frosted diffuser, sized for hallways and either side of a mirror.</p>
+                <div class="edit-actions">
+                <button class="btn btn--dark add-btn" type="button" data-add-id="p-nova" data-name="Nova Linear Sconce" data-price="€ 310">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+                <button class="wish-btn" type="button" data-wish-id="p-nova" data-name="Nova Linear Sconce" data-price="€ 310" aria-label="Save Nova Linear Sconce to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              </div>
+            </article>
+            <article class="spot-item" data-item="p-petal">
+              <div class="spot-photo"><span class="spot-index">06</span><div class="media" style="--img: url('../images/drum-shades.webp')"></div></div>
+              <div class="spot-info">
+                <span class="eyebrow">Pendant</span>
+                <h3>Petal Glass Pendant</h3>
+                <p class="spot-price">€ 430</p>
+                <p class="lead">Hand-blown petal shades in pale amber glass, grouped to make a soft cluster above a table.</p>
+                <div class="edit-actions">
+                <button class="btn btn--dark add-btn" type="button" data-add-id="p-petal" data-name="Petal Glass Pendant" data-price="€ 430">Add to cart <i class="fa-solid fa-bag-shopping"></i></button>
+                <button class="wish-btn" type="button" data-wish-id="p-petal" data-name="Petal Glass Pendant" data-price="€ 430" aria-label="Save Petal Glass Pendant to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              </div>
+            </article>
+          </div>
+          <div class="spot-rail" role="tablist" aria-label="Choose a product">
+          <button class="spot-thumb is-active" type="button" role="tab" aria-selected="true" data-target="p-vesper">
+            <span class="thumb-img"><span class="media" style="--img: url('../images/cage-pendant.webp')"></span></span>
+            <span class="thumb-text"><strong>Vesper Linear Pendant</strong><small>Linear pendant · € 560</small></span>
+          </button>
+          <button class="spot-thumb" type="button" role="tab" aria-selected="false" data-target="p-mini-sconce">
+            <span class="thumb-img"><span class="media" style="--img: url('../images/sphere-chandelier.webp')"></span></span>
+            <span class="thumb-text"><strong>Sable Mini Sconce</strong><small>Wall light · € 265</small></span>
+          </button>
+          <button class="spot-thumb" type="button" role="tab" aria-selected="false" data-target="p-bloom-petite">
+            <span class="thumb-img"><span class="media" style="--img: url('../images/brass-dome-pendants.webp')"></span></span>
+            <span class="thumb-text"><strong>Bloom Petite Chandelier</strong><small>Chandelier · € 880</small></span>
+          </button>
+          <button class="spot-thumb" type="button" role="tab" aria-selected="false" data-target="p-opal">
+            <span class="thumb-img"><span class="media" style="--img: url('../images/paper-lanterns.webp')"></span></span>
+            <span class="thumb-text"><strong>Opal Sphere Table Light</strong><small>Table light · € 240</small></span>
+          </button>
+            <button class="spot-thumb" type="button" role="tab" aria-selected="false" data-target="p-nova">
+              <span class="thumb-img"><span class="media" style="--img: url('../images/edison-bulbs.webp')"></span></span>
+              <span class="thumb-text"><strong>Nova Linear Sconce</strong><small>Wall light · € 310</small></span>
+            </button>
+            <button class="spot-thumb" type="button" role="tab" aria-selected="false" data-target="p-petal">
+              <span class="thumb-img"><span class="media" style="--img: url('../images/drum-shades.webp')"></span></span>
+              <span class="thumb-text"><strong>Petal Glass Pendant</strong><small>Pendant · € 430</small></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Lighting guide (scrubbed bars + counters) -->
+    <section class="section guide" id="guide">
+      <div class="container">
+        <div class="guide-head">
+          <div>
+            <span class="eyebrow" data-reveal>Lighting guide</span>
+            <h2 class="h2" data-split>Scale it right, every time</h2>
+          </div>
+          <div class="guide-intro">
+            <p class="lead" data-reveal>A good rule of thumb is to size a dining pendant at roughly two-thirds of the table's width. Our designers can confirm the details for your room.</p>
+            <a href="contact.html" class="btn btn--dark magnetic" data-reveal>Ask a designer <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="guide-cards">
+          <article class="guide-card" data-reveal>
+            <span class="gc-icon"><i class="fa-solid fa-table-cells-large"></i></span>
+            <span class="gc-room">Dining table, six seats</span>
+            <strong class="gc-val"><span data-count="90">0</span><small>CM WIDE</small></strong>
+            <div class="gr-track"><span class="gr-fill" data-bar style="width: 72%"></span></div>
+          </article>
+          <article class="guide-card is-featured" data-reveal>
+            <span class="gc-icon"><i class="fa-solid fa-arrows-up-to-line"></i></span>
+            <span class="gc-room">Ceiling height, standard room</span>
+            <strong class="gc-val"><span data-count="240">0</span><small>CM CEILING</small></strong>
+            <div class="gr-track"><span class="gr-fill" data-bar style="width: 58%"></span></div>
+          </article>
+          <article class="guide-card" data-reveal>
+            <span class="gc-icon"><i class="fa-solid fa-ruler-vertical"></i></span>
+            <span class="gc-room">Hang height above table</span>
+            <strong class="gc-val"><span data-count="75">0</span><small>CM FROM TABLE</small></strong>
+            <div class="gr-track"><span class="gr-fill" data-bar style="width: 40%"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Immersive campaign (full-bleed parallax) -->
+    <section class="campaign" id="campaign">
+      <div class="campaign-bg">
+        <div class="parallax" data-speed="10">
+          <div class="media" style="--img: url('../images/grand-hall.webp')"></div>
+        </div>
+      </div>
+      <div class="container campaign-copy">
+        <span class="eyebrow" data-reveal>Campaign · The Golden Hour</span>
+        <h2 data-split>Where the day ends in light</h2>
+        <p class="lead" data-reveal>A season of quiet evenings, shot in homes across three continents, lit by the pieces that define the collection.</p>
+        <a href="blog.html" class="btn btn--ghost magnetic" data-reveal>Read the story <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer (identical on every page) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="foot-brand">
+          <a href="index.html" class="logo" aria-label="Aurelle home">
+            <span class="logo-icon"><i class="fa-solid fa-lightbulb"></i></span>
+            <span class="logo-text">Aurelle<small>Lighting &amp; Chandeliers</small></span>
+          </a>
+          <p>Handcrafted lighting for considered interiors, made in small batches.</p>
+          <div class="socials">
+            <a href="404.html" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="404.html" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="404.html" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Shop</h4>
+          <ul>
+            <li><a href="services.html">Chandeliers</a></li>
+            <li><a href="services.html">Pendants</a></li>
+            <li><a href="services.html">Wall &amp; Sconces</a></li>
+            <li><a href="services.html">Table &amp; Floor</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Studio</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Journal</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4 class="foot-h">Contact Us</h4>
+          <ul class="foot-contact">
+            <li><i class="fa-solid fa-phone"></i><span>+91 44 4000 1234</span></li>
+            <li><i class="fa-solid fa-envelope"></i><span>studio@aurelle.example</span></li>
+            <li><i class="fa-solid fa-location-dot"></i><span>742 Evergreen Terrace, Apt 4B<br>Springfield, IL 62704<br>United States</span></li>
+          </ul>
+        </div>
+        <div class="foot-cta">
+          <span class="foot-eyebrow">Let's create something beautiful</span>
+          <h3 class="foot-title">Your light. Our craftsmanship.</h3>
+          <a href="contact.html" class="foot-btn">Start your project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>&copy; 2026 Aurelle Lighting. All rights reserved.</span>
+        <span class="foot-legal"><a href="#">Privacy</a><a href="#">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top (appears after the hero) -->
+  <!-- Shop drawer (cart + wishlist) -->
+  <div class="drawer-overlay" id="drawerOverlay" data-close-drawer></div>
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawerTitle">
+    <div class="drawer-head">
+      <h3 id="drawerTitle">Your cart</h3>
+      <button class="drawer-close" type="button" data-close-drawer aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <ul class="drawer-list" id="drawerList"></ul>
+    <div class="drawer-foot">
+      <span class="drawer-total" id="drawerTotal"></span>
+      <button class="btn btn--dark" type="button" data-close-drawer>Continue shopping</button>
+    </div>
+  </aside>
+
+  <button class="back-to-top" id="backTop" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- Scripts: GSAP + ScrollTrigger → AOS → Lenis → main.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
